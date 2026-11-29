@@ -70,12 +70,539 @@ window.BULTEN = {
   },
   yeni: [],
   siradaki: {
-    no: 7,
-    donem: "23–29 Kasım 2026",
-    yayin: "29 Kasım Pazar",
-    en: { donem: "23–29 November 2026", yayin: "Sunday, 29 November" }
+    no: 8,
+    donem: "30 Kasım – 6 Aralık 2026",
+    yayin: "6 Aralık Pazar",
+    en: { donem: "30 November – 6 December 2026", yayin: "Sunday, 6 December" }
   },
   sayilar: [
+    {
+      no: 7,
+      donem: "23–29 Kasım 2026",
+      yayin: "29 Kasım 2026",
+      sonraki: "6 Aralık Pazar",
+      okuma: 7,
+      gundemNotu: "3 Türkiye, 2 dünya",
+      birDakika: [
+        {
+          baslik: "AVM'lerde giyimde metrekare başına ciro Ekim'de yıllık %24 arttı; genel enflasyon %29,8, giyim ve ayakkabı fiyatlarındaki yıllık artış %13,38'di.",
+          anlam: "Giyim cirosu genel enflasyonun gerisinde, giyim fiyatlarındaki artışın ise üzerinde kaldı; AVM ziyaretçi sayısı da yıllık %6,5 arttı. Seriler farklı kapsamda olduğundan bu karşılaştırma yaklaşık bir gösterge.",
+          ref: "ana",
+          en: {
+            baslik: "Clothing sales per square metre in shopping malls rose 24% year on year in October; headline inflation was 29.8% and the annual rise in clothing and footwear prices 13.38%.",
+            anlam: "Clothing turnover lagged headline inflation but outpaced the rise in clothing prices; mall visitor numbers also rose 6.5% year on year. As the series differ in scope, this comparison is only an approximate indicator."
+          }
+        },
+        {
+          baslik: "Reuters'a göre Shein'in Avrupa geliri üçüncü çeyrekte %27,6 düştü.",
+          anlam: "Şirket, Avrupa'daki ticaret politikası değişiklikleri nedeniyle fiyatlarını artırdığını ve talebin bunun sonucunda zayıfladığını açıkladı. CEO Sky Xu'ya göre Avrupa'da toparlanma, teslimatların çoğunun Avrupa'daki depolardan yapılacağı 2027'nin ikinci yarısını bulabilir.",
+          ref: "h1",
+          en: {
+            baslik: "According to Reuters, Shein's revenue in Europe fell 27.6% in the third quarter.",
+            anlam: "The company said it raised prices in Europe to reflect changes to European trade policy and that demand softened as a result. According to CEO Sky Xu, a recovery in Europe may not come until the second half of 2027, when most deliveries will be made from European warehouses."
+          }
+        },
+        {
+          baslik: "Giyim sanayicileri derneği TGSD, 2027'de asgari ücrete Ocak'ta %18,3, Temmuz'da %8,7 artış önerdi.",
+          anlam: "Öneri, Aralık'ta toplanması beklenen Asgari Ücret Tespit Komisyonu öncesinde gündeme geldi. TGSD'ye göre tekstil ve hazır giyim istihdamı Aralık 2022'den Ağustos 2026'ya 372 bin kişi azaldı.",
+          ref: "h2",
+          en: {
+            baslik: "Clothing manufacturers' association TGSD proposed raising the minimum wage by 18.3% in January and 8.7% in July 2027.",
+            anlam: "The proposal comes ahead of the Minimum Wage Determination Commission, expected to meet in December. According to TGSD, employment in textiles and ready-made clothing fell by 372 thousand people between December 2022 and August 2026."
+          }
+        }
+      ],
+      ana: {
+        id: "ana",
+        kisa: "AVM cirosu",
+        kategori: "tr",
+        tarih: "27 Kasım",
+        tur: "Sektör verisi",
+        okumaSuresi: 2,
+        baslik: "AVM'lerde giyim cirosu Ekim'de yıllık %24 arttı",
+        ozet: "Alışveriş Merkezleri ve Yatırımcıları Derneği (AYD) ile Akademetre Research'ün 27 Kasım'da yayımlanan AVM Metrekare Verimlilik Endeksi'ne göre AVM'lerde metrekare başına ciro Ekim 2026'da geçen yılın aynı ayına göre nominal olarak %27,3 arttı. Giyimde artış %24, ayakkabıda %18,6 oldu. Aynı dönemde TÜİK'in açıkladığı yıllık enflasyon %29,8'di.",
+        ek: "Türkiye genelinde metrekare başına ciro 22.436 TL oldu; İstanbul'da 27.015 TL, Anadolu'da 19.384 TL. Endeks aylık %6,4 artışla 5.885 puana çıktı. Aylık bazda en yüksek artış %12,1 ile giyimde görüldü; ayakkabıda aylık artış %8,2 oldu. Ziyaretçi endeksi Eylül'deki 94'ten 98'e yükseldi; bu, aylık %4,3, yıllık %6,5 artış anlamına geliyor. Elips Haber'in aktardığına göre yıllık ciro artışı sekiz kategoriden yalnızca dördünde enflasyonun üzerinde gerçekleşti ve genel artış reel bazda yaklaşık %2'lik bir daralmaya işaret ediyor.",
+        onemi: "Giyimde yıllık ciro artışı genel enflasyonun yaklaşık 6 puan altında kaldı, ancak TÜİK'e göre giyim ve ayakkabı fiyatlarındaki yıllık artış Ekim'de %13,38'di (Sayı 4); iki seri farklı kapsamda olduğundan birebir karşılaştırılamaz. 11 Aralık'ta açıklanacak Ekim perakende satış hacmi verisi AVM'lere özel olmasa da giyimde satılan miktarın yönüne dair ipucu verecek.",
+        bolumler: [
+          {
+            baslik: "Ekim 2026, yıllık nominal değişim (metrekare başına ciro)",
+            maddeler: [
+              "Genel: %27,3 (yıllık TÜFE: %29,8).",
+              "Eğlence ve hobi: %55 · Teknoloji: %45,4 · Kişisel bakım ve kozmetik: %33,7 · Yiyecek-içecek: %30.",
+              "Giyim: %24 · Ayakkabı: %18,6 · Diğer: %17,3 · Hipermarket: %11,7."
+            ]
+          },
+          {
+            baslik: "Eylül → Ekim, aylık değişim",
+            maddeler: [
+              "Endeks: 5.885 puan (%6,4 artış).",
+              "Giyim: %12,1 · Eğlence ve hobi: %9,7 · Ayakkabı: %8,2 · Diğer: %6,3 · Hipermarket: %4,6 · Yiyecek-içecek: %4 · Kişisel bakım: %1,3 · Teknoloji: -%6,8.",
+              "Ziyaretçi endeksi: 94 → 98 (aylık %4,3, yıllık %6,5 artış; Ekim 2025'te 92)."
+            ]
+          },
+          {
+            baslik: "Metrekare başına ciro, Ekim 2026",
+            maddeler: [
+              "Türkiye geneli: 22.436 TL · İstanbul: 27.015 TL · Anadolu: 19.384 TL."
+            ]
+          }
+        ],
+        not: "AVM Metrekare Verimlilik Endeksi: AYD ile Akademetre Research'ün AVM'lerdeki kiralanabilir alanın metrekaresi başına düşen cironun değişimini izleyen aylık endeksi; enflasyondan arındırılmamış (nominal) değerlerle hesaplanır. Reel değişim: Nominal artıştan enflasyonun etkisi çıkarıldığında kalan değişim. Endeks yalnızca AVM'lerdeki mağazaları kapsar; cadde mağazaları ve online satışlar dahil değildir.",
+        kapak: {
+          gorsel: "kapak-sayi7.jpg",
+          gorselAciklama: "Solda kemerli çatılı bir alışveriş merkezi cephesi, vitrinlerinde pembe bir elbise ve nane yeşili bir tişört; ortada yarı saydam bir kartta kesikli çizgiye ulaşan lavanta rengi bir sütun ve onun biraz altında kalan, üstünde sarı bir nokta olan pembe bir sütun; sağda lavanta ve pembe iki insan figürü, nane yeşili bir alışveriş çantası ve üstlerinde sağa kıvrılan sarı bir ok",
+          en: { gorselAciklama: "On the left, a shopping mall facade with an arched roof, with a pink dress and a mint-green T-shirt in its windows; in the centre, inside a translucent card, a lavender bar reaching a dashed line and a slightly shorter pink bar with a yellow dot on top; on the right, two lavender and pink human figures, a mint-green shopping bag and a yellow arrow curving to the right above them" }
+        },
+        kaynaklar: [
+          {
+            ad: "Bisektör · AVM Metrekare Verimlilik Endeksi, Ekim 2026",
+            url: "https://www.bisektor.com/avm-metrekare-verimlilik-endeksi-2/",
+            tip: "ikinci",
+            en: { ad: "Bisektör · Shopping Mall Square Metre Productivity Index, October 2026" }
+          },
+          {
+            ad: "Ekotürk · AVM'lerde metrekare başına ciro artışı enflasyonun altında kaldı",
+            url: "https://www.ekoturk.com/gundem/avmlerde-metrekare-basina-ciro-ekimde-yuzde-27-3-artti",
+            tip: "ikinci",
+            en: { ad: "Ekotürk · Growth in mall sales per square metre stayed below inflation" }
+          },
+          {
+            ad: "Elips Haber · AVM endeksi: Ziyaretçi sayısı arttı",
+            url: "https://www.elipshaber.com/avm-endeksi-aciklandi-ziyaretci-sayisi-artti-harcama-geriledi",
+            tip: "ikinci",
+            en: { ad: "Elips Haber · Mall index: visitor numbers rose" }
+          },
+          {
+            ad: "Euronews · TÜİK Ekim 2026 enflasyonu",
+            url: "https://tr.euronews.com/2026/11/03/ekimde-yillik-enflasyon-tuik-yuzde-2977-enag-yuzde-4512-acikladi",
+            tip: "ikinci",
+            en: { ad: "Euronews · TurkStat October 2026 inflation" }
+          }
+        ],
+        en: {
+          kisa: "Mall turnover",
+          tarih: "27 Nov",
+          tur: "Industry data",
+          baslik: "Clothing turnover in malls rose 24% year on year in October",
+          ozet: "According to the Shopping Mall Square Metre Productivity Index of the Council of Shopping Centers – Türkiye (AYD) and Akademetre Research, published on 27 November, turnover per square metre in shopping malls rose 27.3% in nominal terms in October 2026 compared with the same month last year. The increase was 24% in clothing and 18.6% in footwear. Annual inflation published by TurkStat for the same period was 29.8%.",
+          ek: "Turnover per square metre was ₺22,436 across Türkiye, ₺27,015 in Istanbul and ₺19,384 in Anatolia. The index rose 6.4% month on month to 5,885 points. The largest monthly increase was in clothing at 12.1%; footwear rose 8.2% month on month. The visitor index rose from 94 in September to 98, a 4.3% monthly and 6.5% annual increase. According to Elips Haber, annual turnover growth outpaced inflation in only four of the eight categories, and the overall increase points to a contraction of about 2% in real terms.",
+          onemi: "Annual turnover growth in clothing was about 6 points below headline inflation, but according to TurkStat the annual rise in clothing and footwear prices was 13.38% in October (Issue 4); as the two series differ in scope, they cannot be compared one to one. October retail sales volume data due on 11 December, though not specific to malls, will give a clue to the direction of quantities sold in clothing.",
+          bolumler: [
+            {
+              baslik: "October 2026, annual nominal change (turnover per square metre)",
+              maddeler: [
+                "Overall: 27.3% (annual CPI: 29.8%).",
+                "Entertainment and hobby: 55% · Technology: 45.4% · Personal care and cosmetics: 33.7% · Food and beverage: 30%.",
+                "Clothing: 24% · Footwear: 18.6% · Other: 17.3% · Hypermarket: 11.7%."
+              ]
+            },
+            {
+              baslik: "September → October, monthly change",
+              maddeler: [
+                "Index: 5,885 points (up 6.4%).",
+                "Clothing: 12.1% · Entertainment and hobby: 9.7% · Footwear: 8.2% · Other: 6.3% · Hypermarket: 4.6% · Food and beverage: 4% · Personal care: 1.3% · Technology: -6.8%.",
+                "Visitor index: 94 → 98 (up 4.3% month on month and 6.5% year on year; 92 in October 2025)."
+              ]
+            },
+            {
+              baslik: "Turnover per square metre, October 2026",
+              maddeler: [
+                "Türkiye overall: ₺22,436 · Istanbul: ₺27,015 · Anatolia: ₺19,384."
+              ]
+            }
+          ],
+          not: "Shopping Mall Square Metre Productivity Index: a monthly index by AYD and Akademetre Research tracking the change in turnover per square metre of leasable area in shopping malls; it is calculated in nominal terms, not adjusted for inflation. Real change: the change remaining once the effect of inflation is removed from the nominal increase. The index covers only stores in shopping malls; high-street stores and online sales are not included."
+        }
+      },
+      haberler: [
+        {
+          id: "h1",
+          kisa: "Shein",
+          kategori: "moda",
+          tarih: "25 Kasım",
+          tur: "Şirket sonuçları",
+          baslik: "Shein'in Avrupa geliri AB ücretleriyle %27,6 düştü",
+          ozet: "Shein, 25 Kasım'da açıkladığı üçüncü çeyrek sonuçlarında net hasılatının yıllık %5,9 düşüşle 10,3 milyar dolar olduğunu bildirdi. Şirketin açıklamasına göre Avrupa'da ticaret politikasındaki değişiklikleri yansıtmak için fiyatlar artırıldı ve talep bunun sonucunda zayıfladı. Reuters'ın aktardığına göre şirketin Avrupa geliri %27,6 düşüşle 2,98 milyar dolara geriledi.",
+          ek: "Reuters'a göre bu sonuçlar, AB'nin e-ticaret ithalatına uyguladığı 3 euroluk ücretin etkisini gösteren ilk sonuçlar; AB, Kasım başından itibaren e-ticaret kolilerine 2 euroluk ek ücret de uygulamaya başladı. Shein'in açıklamasına göre Avrupa'daki teslimatların %40'tan fazlası yerel depolardan yapılıyor; bu oranın yıl sonunda yaklaşık %50'ye çıkması bekleniyor. CEO Sky Xu, analistlerle yaptığı toplantıda Avrupa'daki satışların, teslimatların çoğunun Avrupa'daki depolardan yapılacağı 2027'nin ikinci yarısına kadar toparlanmayabileceğini söyledi.",
+          onemi: "Shein örneğinde düşük değerli kolilere getirilen ücretler, sınır ötesi e-ticaretin Avrupa'daki fiyat avantajını daralttı ve şirket yanıtını yerel depolara kayarak verdi. Bu, Avrupa'da mağaza ve yerel stokla satış yapan moda perakendecileri için rekabet koşullarını değiştiren bir gelişme; ucuz sınır ötesi rakiplerin fiyat baskısının ne ölçüde azalacağı önümüzdeki çeyreklerde izlenecek.",
+          not: "Sınır ötesi e-ticaret: Ürünlerin tüketiciye başka bir ülkedeki depodan, genellikle tek tek koliler hâlinde gönderildiği satış modeli. Yerel depo: Ürünlerin satıldığı bölgede (burada Avrupa'da) tutulduğu ve oradan gönderildiği depo.",
+          kaynaklar: [
+            {
+              ad: "Shein · 2026 üçüncü çeyrek sonuçları",
+              url: "https://ir.sheingroup.com/system/files-encrypted/nasdaq_kms/news/2026/11/25/5-06-03/3Q26_Press_Release_vF.pdf",
+              tip: "resmi",
+              en: { ad: "Shein · Third quarter 2026 results" }
+            },
+            {
+              ad: "Reuters (Yahoo Finance) · Shein, ücretler nedeniyle toparlanmanın zaman alacağını söyledi",
+              url: "https://finance.yahoo.com/small-business/articles/shein-warns-recovery-time-e-120123863.html",
+              tip: "ikinci",
+              en: { ad: "Reuters (Yahoo Finance) · Shein warns recovery will take time as e-commerce fees bite" }
+            },
+            {
+              ad: "FashionUnited · Shein, Avrupa'da toparlanmanın yavaş olacağını söyledi",
+              url: "https://fashionunited.uk/news/business/shein-warns-of-slow-european-recovery-as-eu-import-fees-cut-sales/2026112691577",
+              tip: "ikinci",
+              en: { ad: "FashionUnited · Shein warns of slow European recovery as EU import fees cut sales" }
+            }
+          ],
+          en: {
+            kisa: "Shein",
+            tarih: "25 Nov",
+            tur: "Company results",
+            baslik: "Shein's European revenue falls 27.6% on EU fees",
+            ozet: "Shein reported in its third-quarter results on 25 November that net revenues fell 5.9% year on year to $10.3 billion. According to the company, it raised prices in Europe to reflect changes to trade policy, and demand softened as a result. According to Reuters, the company's revenue in Europe fell 27.6% to $2.98 billion.",
+            ek: "According to Reuters, these are the first results to show the effect of the EU's €3 fee on e-commerce imports; from the start of November, the EU also began imposing an additional €2 fee on e-commerce parcels. According to Shein, more than 40% of its European deliveries are made from local warehouses, a share expected to reach about 50% by the end of the year. CEO Sky Xu told analysts that sales in Europe might not recover until the second half of 2027, when most deliveries will be made from European warehouses.",
+            onemi: "In Shein's case, fees on low-value parcels narrowed the price advantage of cross-border e-commerce in Europe, and the company responded by shifting to local warehouses. This changes the competitive conditions for fashion retailers selling through stores and local stock in Europe; how far price pressure from cheap cross-border rivals eases will be watched over the coming quarters.",
+            not: "Cross-border e-commerce: a sales model in which products are sent to consumers from a warehouse in another country, usually as individual parcels. Local warehouse: a warehouse where products are held and shipped from within the region where they are sold (here, Europe)."
+          }
+        },
+        {
+          id: "h2",
+          kisa: "Asgari ücret önerisi",
+          kategori: "isgucu",
+          tarih: "23 ve 26 Kasım",
+          tur: "Sektör önerisi",
+          baslik: "Giyim sanayicilerinden asgari ücrete yılda iki artış önerisi",
+          ozet: "Türkiye Giyim Sanayicileri Derneği (TGSD), Kasım ayı ekonomi raporu \"Sarmalın Kırılma Noktası\"nda 2027'de asgari ücrete yılda bir yerine iki kez, Ocak'ta %18,3 ve Temmuz'da %8,7 artış yapılmasını önerdi. Rapora göre her artış, sonraki altı ay için beklenen enflasyona göre belirlenecek; Ocak'taki artış 2026'daki alım gücü kaybını da telafi edecek.",
+          ek: "TGSD'nin hesabı, Merkez Bankası'nın 2027 için %21'lik enflasyon ara hedefine ve derneğin 2027'nin ilk yarısı için %11,3, ikinci yarısı için %8,7'lik enflasyon tahminine dayanıyor; 2027 enflasyonu %24,3 olursa Temmuz artışının %10,4'e çıkması öngörülüyor. Dernek, bu modelle 2027 sonunda alım gücünün %6,3 artacağını hesaplıyor. Dernek ayrıca SGK prim desteğinin artırılmasını ve emek yoğun sektörlerde işçi başına aylık 3.500 TL'lik desteğin sürdürülmesini istiyor. TGSD'ye göre tekstil ve hazır giyim istihdamı Aralık 2022'de 1 milyon 222 binden Ağustos 2026'da 850 bine indi. TGSD Başkanı Toygar Narbay da 26 Kasım'da CNBC-e'de bu 372 bin kişilik istihdam kaybına dikkat çekti. Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan'a göre Asgari Ücret Tespit Komisyonu Aralık'ta toplanacak; ilk toplantının tarihi henüz açıklanmadı. 2026'da net asgari ücret 28.075,50 TL.",
+          onemi: "Öneri bir sektör derneğinin görüşü ve komisyonun kararını bağlamıyor. Böyle bir model hayata geçerse ücret maliyeti yıl içinde iki kez değişir; bu da yıllık ücret bütçesini iki aşamalı hâle getirir. Emek yoğun perakende için komisyonun kararı ve Temmuz'da ara artış yapılıp yapılmayacağı, Aralık'ın yakından izlenecek başlıkları arasında.",
+          not: "Ara hedef: Merkez Bankası'nın yıl sonu enflasyonu için açıkladığı ve para politikasına yön veren hedef. Alım gücü: Ücretle satın alınabilecek mal ve hizmet miktarı; ücret artışı enflasyonun üzerindeyse artar.",
+          kaynaklar: [
+            {
+              ad: "Sözcü · Asgari ücrete ikili zam önerisi (TGSD raporu)",
+              url: "https://www.sozcu.com.tr/asgari-ucrete-ikili-zam-onerisi-p383610",
+              tip: "ikinci",
+              en: { ad: "Sözcü · Two-step minimum wage increase proposal (TGSD report)" }
+            },
+            {
+              ad: "CNBC-e · Hazır giyim sanayicilerinden iki aşamalı artış önerisi",
+              url: "https://www.cnbce.com/haberler/hazir-giyim-sanayicilerinden-asgari-ucret-icin-iki-asamali-zam-onerisi-h42716",
+              tip: "ikinci",
+              en: { ad: "CNBC-e · Two-stage increase proposal from clothing manufacturers" }
+            },
+            {
+              ad: "Sabah · 2027 asgari ücret görüşmeleri ne zaman başlayacak?",
+              url: "https://www.sabah.com.tr/memurlar/haberler/2026/11/23/2027-asgari-ucret-gorusmeleri-ne-zaman-baslayacak-ilk-toplanti-tarihi-belli-oluyor",
+              tip: "ikinci",
+              en: { ad: "Sabah · When will the 2027 minimum wage talks begin?" }
+            }
+          ],
+          en: {
+            kisa: "Minimum wage proposal",
+            tarih: "23 and 26 Nov",
+            tur: "Industry proposal",
+            baslik: "Clothing manufacturers propose two minimum wage increases a year",
+            ozet: "In its November economic report \"The Breaking Point of the Spiral\", the Turkish Clothing Manufacturers' Association (TGSD) proposed raising the minimum wage twice a year instead of once in 2027: by 18.3% in January and 8.7% in July. According to the report, each increase would be set according to expected inflation for the following six months; the January increase would also make up for the loss of purchasing power in 2026.",
+            ek: "TGSD's calculation is based on the Central Bank's 21% interim inflation target for 2027 and the association's inflation forecasts of 11.3% for the first half and 8.7% for the second half of 2027; if 2027 inflation is 24.3%, the July increase is projected to rise to 10.4%. The association calculates that this model would raise purchasing power by 6.3% by the end of 2027. The association is also calling for higher social security premium support and for maintaining the monthly ₺3,500 per-worker support in labour-intensive sectors. According to TGSD, employment in textiles and ready-made clothing fell from 1 million 222 thousand in December 2022 to 850 thousand in August 2026. TGSD Chairman Toygar Narbay also highlighted this loss of 372 thousand jobs on CNBC-e on 26 November. According to Labour and Social Security Minister Vedat Işıkhan, the Minimum Wage Determination Commission will meet in December; the date of the first meeting has not yet been announced. The net minimum wage in 2026 is ₺28,075.50.",
+            onemi: "The proposal is the view of an industry association and does not bind the commission's decision. If such a model were adopted, wage costs would change twice during the year, turning the annual wage budget into a two-stage one. For labour-intensive retail, the commission's decision and whether there will be an interim increase in July are among the issues to watch closely in December.",
+            not: "Interim target: the year-end inflation target announced by the Central Bank that guides monetary policy. Purchasing power: the quantity of goods and services that can be bought with a wage; it rises if wage growth exceeds inflation."
+          }
+        },
+        {
+          id: "h3",
+          kisa: "Hane kredileri",
+          kategori: "tr",
+          tarih: "27 Kasım",
+          tur: "Resmî rapor",
+          baslik: "Merkez Bankası: Kredi kartı ve KMH büyümesi yavaşladı",
+          ozet: "Merkez Bankası'nın 27 Kasım'da yayımladığı Finansal İstikrar Raporu'na göre bireysel kredilerdeki yavaşlama özellikle yılın ikinci yarısında belirginleşti. Raporda, limitlerin gelirle uyumlu hâle getirilmesinin ardından bireysel kredi kartı ve kredili mevduat hesabı (KMH) limit ve bakiye büyümelerinin yavaşladığı belirtildi.",
+          ek: "Forbes Türkiye'nin aktardığına göre bireysel kredilerin yıllık büyümesi yıl başındaki %47'den Kasım başında %33'e indi; bireysel kredilerde takipteki alacak oranı 2025 sonundaki %4'ten %5,5'e yükseldi, kredi kartlarında bu oran %5,9. Rapora göre teminatsız kredilerdeki bakiye yüksek borçlu ve yüksek limitli bireylerde yoğunlaşıyor ve ödeme gecikmeleri yüksek borca sahip bireylerde daha belirgin. Hanelerin toplam borçluluğu ise uzun vadeli teminatlı kredilerin milli gelire oranla gerilemesi nedeniyle düşük seyrediyor.",
+          onemi: "Kart limitlerinin gelire bağlanması ve bireysel kredilerdeki yavaşlama, hanelerin kartla harcama imkânının daha yavaş büyüdüğüne işaret ediyor; kartla ve taksitle yapılan giyim alışverişi açısından bu, izlenecek bir başlık. Ödeme gecikmelerinin yüksek borçlu bireylerde yoğunlaşması, talebin hangi müşteri gruplarında daha kırılgan olabileceği sorusunu gündeme getiriyor.",
+          not: "Finansal İstikrar Raporu: Merkez Bankası'nın yılda iki kez yayımladığı, finansal sistemdeki riskleri değerlendiren rapor. KMH (kredili mevduat hesabı): Banka hesabına tanımlanan ve eksi bakiyeye düşülebilen kredi. Takipteki alacak oranı: Ödemesi gecikmiş ve tahsili şüpheli hâle gelmiş kredilerin toplam kredilere oranı. Teminatsız kredi: İhtiyaç kredisi ve kredi kartı gibi karşılığında ipotek ya da rehin alınmayan kredi.",
+          kaynaklar: [
+            {
+              ad: "CNN Türk (AA) · TCMB Finansal İstikrar Raporu yayımlandı",
+              url: "https://www.cnnturk.com/ekonomi/tcmb-finansal-istikrar-raporu-yayimlandi-3498914",
+              tip: "ikinci",
+              en: { ad: "CNN Türk (AA) · CBRT publishes Financial Stability Report" }
+            },
+            {
+              ad: "Akşam · TCMB Finansal İstikrar Raporu yayımlandı",
+              url: "https://www.aksam.com.tr/guncel/tcmb-finansal-istikrar-raporu-yayimlandi/haber-1717897",
+              tip: "ikinci",
+              en: { ad: "Akşam · CBRT publishes Financial Stability Report" }
+            },
+            {
+              ad: "Forbes Türkiye · Finansal İstikrar Raporu: Kredi büyümesi yavaşladı",
+              url: "https://www.forbes.com.tr/para-yatirim/tcmb-finansal-istikrar-raporu-yayimlandi-kredi-buyumesi-yavasladi-fon-cikislari-tl-mevduata-yoneldi",
+              tip: "ikinci",
+              en: { ad: "Forbes Türkiye · Financial Stability Report: loan growth slowed" }
+            }
+          ],
+          en: {
+            kisa: "Household credit",
+            tarih: "27 Nov",
+            tur: "Official report",
+            baslik: "Central Bank: credit card and overdraft growth slowed",
+            ozet: "According to the Financial Stability Report published by the Central Bank on 27 November, the slowdown in retail loans became particularly pronounced in the second half of the year. The report said that, after limits were aligned with income, the growth of limits and balances on personal credit cards and overdraft accounts slowed.",
+            ek: "According to Forbes Türkiye, annual growth in retail loans fell from 47% at the start of the year to 33% at the beginning of November; the non-performing loan ratio for retail loans rose from 4% at the end of 2025 to 5.5%, and the ratio for credit cards is 5.9%. According to the report, balances on unsecured loans are concentrated among highly indebted individuals with high limits, and payment delays are more pronounced among individuals with high debt. Households' overall indebtedness remains low because long-term secured loans have declined relative to national income.",
+            onemi: "The linking of card limits to income and the slowdown in retail lending suggest that households' capacity to spend by card is growing more slowly; this is an issue to watch for clothing purchases made by card and in instalments. The concentration of payment delays among highly indebted individuals raises the question of which customer groups' demand may be more fragile.",
+            not: "Financial Stability Report: a report published twice a year by the Central Bank assessing risks in the financial system. Overdraft account: credit attached to a bank account that allows a negative balance. Non-performing loan ratio: the ratio of overdue loans whose collection has become doubtful to total loans. Unsecured loan: credit such as consumer loans and credit cards for which no mortgage or collateral is taken."
+          }
+        },
+        {
+          id: "h4",
+          kisa: "İflas uyarısı",
+          kategori: "tr",
+          tarih: "23 Kasım",
+          tur: "Sektör açıklaması",
+          baslik: "Ege hazır giyim ihracatçılarından 2027 için iflas uyarısı",
+          ozet: "Ege Hazır Giyim ve Konfeksiyon İhracatçıları Birliği Başkanı Çağlar Bağcı, 23 Kasım'da Bloomberg HT'ye yaptığı açıklamada \"Mart ve Nisan aylarında ciddi bir iflas dalgası gelebilir\" dedi ve bunun yalnızca hazır giyimi değil tüm sektörleri etkileyebileceğini söyledi. Bağcı, \"Umuyorum yanılırım\" diye ekledi.",
+          ek: "Bloomberg HT'nin aktardığına göre Türkiye'nin hazır giyim ihracatı Ekim'de %14 düşüşle 1,3 milyar dolar oldu, Ege'de düşüş %10'du (Ticaret Bakanlığı ve TİM verilerine göre düşüş %14,1, Sayı 4). Bağcı, hazır giyim ihracatının 2026'yı yaklaşık %10, Ege'nin yaklaşık %5 kayıpla kapatmasını beklediğini; yılbaşından bu yana enflasyonun yaklaşık %22–23, dolar kurunun ise yaklaşık %12 arttığını söyledi. Bağcı, fiilen %0,8–1 düzeyinde olduğunu söylediği döviz dönüşüm desteğinin yeniden %3'e, emek yoğun sektörlerde çalışan başına 3.500 TL olan istihdam desteğinin 6.000 TL'ye çıkarılmasını istedi. Bağcı'ya göre savaşların sona ermesi ve ABD Merkez Bankası'nın (Fed) faiz indirmesi hâlinde iflas dalgası önlenebilir.",
+          onemi: "Uyarı bir veri değil, ihracatçı bir birlik başkanının değerlendirmesi. Kurdaki artışın enflasyonun gerisinde kalması ihracat ağırlıklı üreticilerin maliyet baskısını artırıyor; bu üreticilerin bir kısmı yurt içindeki moda perakendesine de üretim yaptığından, 2027'nin ilk aylarında tedarikçilerin finansal dayanıklılığı sorusu gündeme geliyor.",
+          not: "Döviz dönüşüm desteği: İhracatçının döviz gelirini Türk lirasına çevirirken aldığı ek destek. İstihdam desteği: Emek yoğun sektörlerde çalışan başına işverene sağlanan destek. Fed: ABD Merkez Bankası.",
+          kaynaklar: [
+            {
+              ad: "Bloomberg HT · Hazır giyim sektöründen 2027 için iflas dalgası uyarısı",
+              url: "https://www.bloomberght.com/hazir-giyim-sektorunden-2027-icin-iflas-dalgasi-uyarisi-3795454",
+              tip: "ikinci",
+              en: { ad: "Bloomberg HT · Clothing sector warns of a wave of bankruptcies in 2027" }
+            }
+          ],
+          en: {
+            kisa: "Bankruptcy warning",
+            tarih: "23 Nov",
+            tur: "Industry statement",
+            baslik: "Aegean clothing exporters warn of bankruptcies in 2027",
+            ozet: "Çağlar Bağcı, Chairman of the Aegean Ready-to-Wear and Apparel Exporters' Association, told Bloomberg HT on 23 November that \"a serious wave of bankruptcies may come in March and April\" and said this could affect not only clothing but all sectors. Bağcı added: \"I hope I am wrong.\"",
+            ek: "According to Bloomberg HT, Türkiye's clothing exports fell 14% to $1.3 billion in October, and the Aegean region's fell 10% (according to Ministry of Trade and TİM data, the decline was 14.1%, Issue 4). Bağcı said he expects clothing exports to end 2026 down about 10% and the Aegean's down about 5%, and that inflation has risen by about 22–23% since the start of the year while the dollar rate has risen by about 12%. Bağcı called for the foreign-exchange conversion support, which he said is effectively 0.8–1%, to be raised back to 3%, and for the employment support in labour-intensive sectors to be raised from ₺3,500 to ₺6,000 per employee. According to Bağcı, the wave of bankruptcies could be averted if the wars end and the US Federal Reserve (Fed) cuts rates.",
+            onemi: "The warning is not data but the assessment of the chairman of an exporters' association. The dollar rate rising less than inflation increases cost pressure on export-oriented manufacturers; as some of these manufacturers also produce for domestic fashion retail, the question of suppliers' financial resilience in the first months of 2027 arises.",
+            not: "Foreign-exchange conversion support: additional support exporters receive when converting foreign-currency proceeds into Turkish lira. Employment support: support provided to employers per employee in labour-intensive sectors. Fed: the US Federal Reserve."
+          }
+        },
+        {
+          id: "h5",
+          kisa: "Bangladeş",
+          kategori: "moda",
+          tarih: "26 Kasım",
+          tur: "Tedarik",
+          baslik: "Reuters: Markalar Bangladeş'ten Hindistan'a sipariş kaydırdı",
+          ozet: "Reuters'ın 26 Kasım tarihli özel haberinde görüştüğü ve adı verilmeyen üç fabrika sahibine göre küresel moda markaları, Bangladeş'teki işçi eylemleri ve artan maliyetler nedeniyle 1–18 Kasım arasında yaklaşık 254 milyon dolarlık siparişi ağırlıkla Hindistan'a kaydırdı; bu, aylık siparişlerin yaklaşık onda birine karşılık geliyor. Aynı fabrika sahiplerine göre bu markalar arasında Zara, H&M, Marks & Spencer ve Celio var.",
+          ek: "Inditex yorum yapmayı reddetti; M&S, H&M ve Celio Reuters'ın sorularını yanıtlamadı. Bangladeş Hazır Giyim Üreticileri ve İhracatçıları Birliği'ne (BGMEA) göre protestolar 400 milyon doları aşan üretim kaybına yol açtı; Reuters'ın tahminine göre Dakka çevresindeki fabrikalar 20–25 üretim günü kaybetti. Bangladeş hükümeti asgari ücrette %36'lık artışı onayladı; Reuters'a göre bu, son 40 yılın en düşük artışı. BGMEA yönetim kurulu üyesi M. Mohiuddin Chowdhury'ye göre rakip üretim merkezlerinde teslim süresi 60–90 gün, Bangladeş'te ise yaklaşık 120 gün. Chowdhury, \"Markalar sıkı teslim tarihlerine yetişme baskısı altındayken fiyat ikinci planda kalıyor\" dedi.",
+          onemi: "Haber, büyük alıcıların tedarikte istikrara ve teslim süresine fiyat kadar önem verdiğini gösteren bir örnek. Kaymanın geçici mi kalıcı mı olacağı henüz belli değil; BGMEA yönetim kurulu üyesi Chowdhury de asıl zorluğun, geçici kaymalar kalıcı tedarik kararlarına dönüşmeden alıcıların güvenini yeniden kazanmak olduğunu söylüyor. Uzak Asya'dan tedarik eden perakendeciler için teslim süresi ve maliyet riskinin nasıl değişeceği izlenecek.",
+          not: "BGMEA: Bangladeş'in hazır giyim üreticileri ve ihracatçılarının birliği. Teslim süresi: Siparişin verilmesinden ürünün teslimine kadar geçen süre.",
+          kaynaklar: [
+            {
+              ad: "Reuters (Investing.com) · Küresel moda markaları Bangladeş'ten Hindistan'a sipariş kaydırıyor",
+              url: "https://www.investing.com/news/stock-market-news/exclusiveglobal-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest-5053435",
+              tip: "ikinci",
+              en: { ad: "Reuters (Investing.com) · Global fashion brands shift orders from Bangladesh to India amid unrest" }
+            },
+            {
+              ad: "Reuters (bdnews24) · Küresel moda markaları Bangladeş'ten Hindistan'a sipariş kaydırıyor",
+              url: "https://bdnews24.com/bangladesh/qn3rdn1k0m",
+              tip: "ikinci",
+              en: { ad: "Reuters (bdnews24) · Global fashion brands shift orders from Bangladesh to India amid unrest" }
+            }
+          ],
+          en: {
+            kisa: "Bangladesh",
+            tarih: "26 Nov",
+            tur: "Sourcing",
+            baslik: "Reuters: brands shift orders from Bangladesh to India",
+            ozet: "According to three unnamed factory owners quoted in a Reuters exclusive dated 26 November, global fashion brands diverted about $254 million of orders, mostly to India, between 1 and 18 November because of labour unrest and rising costs in Bangladesh; this corresponds to nearly a tenth of monthly orders. According to the same factory owners, the brands include Zara, H&M, Marks & Spencer and Celio.",
+            ek: "Inditex declined to comment; M&S, H&M and Celio did not respond to Reuters' requests for comment. According to the Bangladesh Garment Manufacturers and Exporters Association (BGMEA), the protests caused production losses of more than $400 million; according to Reuters' estimate, factories around Dhaka lost 20–25 production days. The Bangladesh government approved a 36% minimum wage increase; according to Reuters, this is the smallest in four decades. According to BGMEA director M. Mohiuddin Chowdhury, lead times at rival hubs are 60–90 days, against about 120 days in Bangladesh. Chowdhury said: \"Price becomes secondary when brands are under pressure to meet strict delivery deadlines.\"",
+            onemi: "The story is an example of large buyers giving stability and lead times as much weight as price in sourcing. Whether the shift will be temporary or permanent is not yet clear; BGMEA director Chowdhury also says the challenge is to restore buyers' confidence before temporary shifts become long-term sourcing decisions. How lead-time and cost risk change for retailers sourcing from the Far East will be watched.",
+            not: "BGMEA: Bangladesh's association of garment manufacturers and exporters. Lead time: the time between placing an order and delivery of the product."
+          }
+        }
+      ],
+      takipte: [
+        {
+          baslik: "Ekonomik güven Kasım'da arttı, 100'ün altında kaldı",
+          kategori: "tr",
+          tarih: "24 ve 27 Kasım",
+          onceki: { no: 3, id: "veri" },
+          simdi: "TÜİK verilerine göre ekonomik güven endeksi Kasım'da %1,1 artışla 97,3'ten 98,4'e yükseldi. Perakende ticaret güveni %0,9 artışla 113,6'ya çıktı; alt endekslerde gelecek üç aya dair satış beklentisi %3,5 artarken son üç aydaki satışlar endeksi %0,7 geriledi.",
+          kaynaklar: [
+            {
+              ad: "Forbes Türkiye · Ekonomik güven endeksi Kasım'da 98,4'e yükseldi",
+              url: "https://www.forbes.com.tr/ekonomi/ekonomik-guven-endeksi-kasimda-yuzde-1-1-artisla-98-4-e-yukseldi",
+              tip: "ikinci",
+              en: { ad: "Forbes Türkiye · Economic confidence index rose to 98.4 in November" }
+            },
+            {
+              ad: "Sabah · Hizmet ve perakende ticarette güven arttı (TÜİK)",
+              url: "https://www.sabah.com.tr/ekonomi/tuik-uc-sektorde-guven-tablosunu-acikladi-hizmet-ve-perakende-ticarette-guven-artti-7708186",
+              tip: "ikinci",
+              en: { ad: "Sabah · Confidence rose in services and retail trade (TurkStat)" }
+            }
+          ],
+          en: {
+            baslik: "Economic confidence rose in November, stayed below 100",
+            tarih: "24 and 27 Nov",
+            simdi: "According to TurkStat, the economic confidence index rose 1.1% in November, from 97.3 to 98.4. Retail trade confidence rose 0.9% to 113.6; among its sub-indices, the sales expectation for the next three months rose 3.5%, while the index for sales over the past three months fell 0.7%."
+          }
+        }
+      ],
+      sinyal: {
+        baslik: "Müşteri mağazada, kartla harcamanın büyümesi yavaşlıyor",
+        metin: "Türkiye'den bu haftaki veriler iki yönü birlikte gösteriyor. AVM'lere gelen ziyaretçi sayısı geçen yılın üzerinde ve giyimde ciro artışı, farklı kapsamdaki fiyat serisiyle kıyaslandığında kategori fiyatlarındaki artışın üzerinde. Öte yandan Merkez Bankası'na göre kart limitlerinin gelire bağlanmasının ardından kredi kartı ve KMH kullanımındaki büyüme yavaşladı ve ödeme gecikmeleri yüksek borçlu kesimde yoğunlaşıyor. Yani mağaza trafiği tek başına talebin gücünü göstermiyor; harcamanın neyle ödendiği de belirleyici hâle geliyor.",
+        dayanak: ["ana", "h3"],
+        en: {
+          baslik: "Customers are in the mall, but growth in card spending is slowing",
+          metin: "This week's data from Türkiye show two sides at once. Visitor numbers at shopping malls are above last year's, and growth in clothing turnover, compared with a price series of different scope, is above the rise in category prices. On the other hand, according to the Central Bank, growth in credit card and overdraft use slowed after card limits were linked to income, and payment delays are concentrated among highly indebted borrowers. In other words, store traffic alone does not show the strength of demand; how spending is paid for is also becoming decisive."
+        }
+      },
+      veri: {
+        id: "veri",
+        kisa: "Çorap ihracatı",
+        kategori: "icgiyim",
+        tarih: "28 Kasım",
+        tur: "Dış ticaret verisi",
+        deger: "846,8 mn $",
+        baslik: "Çorap ihracatı dokuz ayda 846,8 milyon dolar oldu",
+        metin: "Anadolu Ajansı'nın 28 Kasım'da aktardığı verilere göre Türkiye'nin çorap ihracatı 2026'nın Ocak–Eylül döneminde 846,8 milyon dolar, ithalatı 53,7 milyon dolar oldu; dış ticaret fazlası 793,1 milyon dolara ulaştı. İhracatta ilk sırada 168,8 milyon dolarla Almanya, ikinci sırada 145,1 milyon dolarla İngiltere yer aldı.",
+        karsilastirma: [
+          { etiket: "Almanya", deger: 168.8, vurgu: true, en: { etiket: "Germany" } },
+          { etiket: "İngiltere", deger: 145.1, en: { etiket: "United Kingdom" } },
+          { etiket: "Fransa", deger: 83.2, en: { etiket: "France" } },
+          { etiket: "İspanya", deger: 61, en: { etiket: "Spain" } },
+          { etiket: "Hollanda", deger: 50.2, en: { etiket: "Netherlands" } },
+          { etiket: "İsveç", deger: 44.7, en: { etiket: "Sweden" } }
+        ],
+        olcek: 180,
+        orneklem: "Milyon dolar, Ocak–Eylül 2026, ülkelere göre ihracat · Anadolu Ajansı, 28 Kasım 2026'da yayımlandı",
+        ozet: "Anadolu Ajansı'nın derlediği verilerden öne çıkanlar:",
+        maddeler: [
+          "Ürün grubu tayt, konçlu çorap, soket, baskılı çorap, patik ve külotlu çorabı kapsıyor.",
+          "AA'nın aktardığı TÜİK verilerine göre geçen yılın tamamında çorap ihracatı 1,2 milyar dolardı.",
+          "Dokuz aylık rakam ile geçen yılın tamamına ait rakam aynı dönemi kapsamadığından birebir karşılaştırılamaz; haberde dokuz aylık rakamın geçen yılın aynı dönemine göre değişimi verilmedi."
+        ],
+        onemi: "İlk altı pazarın tamamının Avrupa'da olması, çorap ihracatının büyük ölçüde Avrupa talebine bağlı olduğunu gösteriyor. Dokuz aylık rakamın geçen yılın aynı dönemiyle karşılaştırması açıklanmadığından, ihracatın yönü bu veriden okunamıyor.",
+        not: "Dış ticaret fazlası: İhracatın ithalattan fazla olduğu tutar. Külotlu çorap: Bel kısmı külot biçiminde olan ince çorap.",
+        kaynaklar: [
+          {
+            ad: "Anadolu Ajansı · Türk çoraplarının ihracat rotasında Avrupa ülkeleri ve ABD",
+            url: "https://www.aa.com.tr/tr/ekonomi/turk-coraplarinin-ihracat-rotasinda-avrupa-ulkeleri-ve-abd-yer-aldi/4141195",
+            tip: "ikinci",
+            en: { ad: "Anadolu Agency · European countries and the US on the export route of Turkish socks" }
+          }
+        ],
+        en: {
+          kisa: "Sock exports",
+          tarih: "28 Nov",
+          tur: "Foreign trade data",
+          deger: "$846.8m",
+          baslik: "Sock exports reached $846.8 million in nine months",
+          metin: "According to data reported by Anadolu Agency on 28 November, Türkiye's sock exports were $846.8 million and imports $53.7 million in January–September 2026; the trade surplus reached $793.1 million. Germany ranked first among export markets with $168.8 million, followed by the United Kingdom with $145.1 million.",
+          orneklem: "Million dollars, January–September 2026, exports by country · Anadolu Agency, published 28 November 2026",
+          ozet: "Highlights from the data compiled by Anadolu Agency:",
+          maddeler: [
+            "The product group covers leggings, knee-highs, ankle socks, printed socks, slipper socks and tights.",
+            "According to TurkStat data reported by AA, sock exports totalled $1.2 billion last year.",
+            "As the nine-month figure and last year's full-year figure do not cover the same period, they cannot be compared one to one; the report did not give the change in the nine-month figure from the same period last year."
+          ],
+          onemi: "All of the top six markets being in Europe shows that sock exports depend heavily on European demand. As no comparison of the nine-month figure with the same period last year was published, the direction of exports cannot be read from these data.",
+          not: "Trade surplus: the amount by which exports exceed imports. Tights: thin hosiery with a briefs-shaped waist section."
+        }
+      },
+      etkinlikler: [
+        {
+          ad: "Asgari Ücret Tespit Komisyonu",
+          tur: "Beklenen toplantı",
+          baslangic: "2026-12-01",
+          bitis: "2026-12-31",
+          yer: "Türkiye",
+          aciklama: "Bakan Işıkhan'a göre komisyon 2027 asgari ücretini belirlemek için Aralık'ta toplanacak; ilk toplantının tarihi henüz açıklanmadı.",
+          url: "https://www.sabah.com.tr/memurlar/haberler/2026/11/23/2027-asgari-ucret-gorusmeleri-ne-zaman-baslayacak-ilk-toplanti-tarihi-belli-oluyor",
+          en: {
+            ad: "Minimum Wage Determination Commission",
+            tur: "Expected meeting",
+            yer: "Türkiye",
+            aciklama: "According to Minister Işıkhan, the commission will meet in December to set the 2027 minimum wage; the date of the first meeting has not yet been announced.",
+            tahminiMetin: "December (estimated)"
+          },
+          tahmini: true,
+          tahminiMetin: "Aralık (tahmini)"
+        },
+        {
+          ad: "Inditex 9 aylık sonuçları",
+          tur: "Şirket sonuçları",
+          baslangic: "2026-12-02",
+          bitis: "2026-12-02",
+          yer: "Arteixo",
+          aciklama: "Zara'nın sahibi Inditex, Şubat–Ekim dönemi sonuçlarını açıklayacak. Tarih piyasa takviminden; şirketin kendi takviminden doğrulanamadı.",
+          url: "https://www.marketscreener.com/quote/stock/INDITEX-46535998/calendar/",
+          en: {
+            ad: "Inditex nine-month results",
+            tur: "Company results",
+            yer: "Arteixo",
+            aciklama: "Zara owner Inditex will publish its February–October results. Date from a market calendar; it could not be verified against the company's own calendar.",
+            tahminiMetin: "2 December (estimated)"
+          },
+          tahmini: true,
+          tahminiMetin: "2 Aralık (tahmini)"
+        },
+        {
+          ad: "Kasım ayı enflasyonu",
+          tur: "Veri günü",
+          baslangic: "2026-12-03",
+          bitis: "2026-12-03",
+          yer: "TÜİK",
+          aciklama: "TÜİK Kasım ayı tüketici fiyatlarını açıklayacak; indirim döneminin giyim fiyatlarına yansıması görülecek.",
+          url: "https://www.foreks.com/haber/detay/69566f3367ad3132ebdf7774/PICNEWS/tr/tuik-2026-yili-veri-yayin-takvimini-acikladi-01-01-26/",
+          en: {
+            ad: "November inflation",
+            tur: "Data release",
+            yer: "TurkStat",
+            aciklama: "TurkStat will publish November consumer prices, showing how the sales period is reflected in clothing prices."
+          }
+        },
+        {
+          ad: "Victoria's Secret üçüncü çeyrek sonuçları",
+          tur: "Şirket sonuçları",
+          baslangic: "2026-12-03",
+          bitis: "2026-12-03",
+          yer: "ABD",
+          aciklama: "Victoria's Secret & Co., Ağustos–Ekim dönemi sonuçlarını açıklayacak; analist toplantısı ABD Doğu saatiyle 08.30'da.",
+          url: "https://www.globenewswire.com/news-release/2026/11/12/3401582/0/en/victoria-s-secret-co-invites-you-to-listen-to-the-third-quarter-2026-earnings-call.html",
+          en: {
+            ad: "Victoria's Secret third-quarter results",
+            tur: "Company results",
+            yer: "US",
+            aciklama: "Victoria's Secret & Co. will publish its August–October results; the earnings call is at 8:30 a.m. US Eastern Time."
+          }
+        },
+        {
+          ad: "Merkez Bankası faiz kararı",
+          tur: "Karar günü",
+          baslangic: "2026-12-10",
+          bitis: "2026-12-10",
+          yer: "TCMB",
+          aciklama: "Para Politikası Kurulu'nun yılın son toplantısı. Ekim'deki toplantıda politika faizi %37'den %36'ya indirilmişti.",
+          url: "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
+          en: {
+            ad: "Central Bank rate decision",
+            tur: "Decision day",
+            yer: "CBRT",
+            aciklama: "The Monetary Policy Committee's last meeting of the year. At the October meeting the policy rate was cut from 37% to 36%."
+          }
+        },
+        {
+          ad: "Ekim ayı perakende satışları",
+          tur: "Veri günü",
+          baslangic: "2026-12-11",
+          bitis: "2026-12-11",
+          yer: "TÜİK",
+          aciklama: "TÜİK Ekim ayı ticaret satış hacmi verilerini açıklayacak; AVM'lerde giyim cirosunun enflasyonun gerisinde kaldığı Ekim'de giyim satış hacminin nasıl seyrettiği görülecek.",
+          url: "https://www.foreks.com/haber/detay/69566f3367ad3132ebdf7774/PICNEWS/tr/tuik-2026-yili-veri-yayin-takvimini-acikladi-01-01-26/",
+          en: {
+            ad: "October retail sales",
+            tur: "Data release",
+            yer: "TurkStat",
+            aciklama: "TurkStat will publish October trade sales volume data, showing how clothing sales volume performed in October, when clothing turnover in shopping malls lagged inflation."
+          }
+        }
+      ],
+      en: {
+        donem: "23–29 November 2026",
+        yayin: "29 November 2026",
+        sonraki: "Sunday, 6 December",
+        gundemNotu: "3 Türkiye, 2 global"
+      }
+    },
     {
       no: 6,
       donem: "16–22 Kasım 2026",
