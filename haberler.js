@@ -70,12 +70,647 @@ window.BULTEN = {
   },
   yeni: [],
   siradaki: {
-    no: 8,
-    donem: "30 Kasım – 6 Aralık 2026",
-    yayin: "6 Aralık Pazar",
-    en: { donem: "30 November – 6 December 2026", yayin: "Sunday, 6 December" }
+    no: 9,
+    donem: "7–13 Aralık 2026",
+    yayin: "13 Aralık Pazar",
+    en: { donem: "7–13 December 2026", yayin: "Sunday, 13 December" }
   },
   sayilar: [
+    {
+      no: 8,
+      donem: "30 Kasım – 6 Aralık 2026",
+      yayin: "6 Aralık 2026",
+      sonraki: "13 Aralık Pazar",
+      okuma: 7,
+      gundemNotu: "2 Türkiye, 4 dünya",
+      birDakika: [
+        {
+          baslik: "Asgari ücret görüşmeleri 9 Aralık'ta başlıyor; TÜRK-İŞ, komisyonun yapısı değişmedikçe katılmayacağını yineledi.",
+          anlam: "2027'nin ücret maliyeti Aralık'ta netleşecek; geçen yıl karar, ilk toplantıdan 11 gün sonra 23 Aralık'ta açıklanmıştı. DİSK de bu hafta asgari ücretin yılda en az iki kez güncellenmesini istedi.",
+          ref: "ana",
+          en: {
+            baslik: "Minimum wage talks begin on 9 December; TÜRK-İŞ repeated that it will not take part unless the commission's structure changes.",
+            anlam: "The 2027 wage cost will become clear in December; last year the decision was announced on 23 December, 11 days after the first meeting. DİSK also called this week for the minimum wage to be updated at least twice a year."
+          }
+        },
+        {
+          baslik: "Inditex'in satışları dokuz ayda %8,4 arttı; 1–28 Kasım'da artış sabit kurla %8 oldu.",
+          anlam: "Kasım'daki artış, sabit kurla %9,4 olan Ağustos–Ekim büyümesinin biraz altında kaldı; şirket sonbahar–kış koleksiyonlarının çok iyi karşılandığını belirtti. Mağaza sayısı bir yılda azalırken satışlar büyümeye devam etti.",
+          ref: "h1",
+          en: {
+            baslik: "Inditex sales rose 8.4% in nine months; growth was 8% at constant currency on 1–28 November.",
+            anlam: "November growth was slightly below the 9.4% constant-currency growth of August–October; the company said its autumn–winter collections had been very well received. Sales kept growing while the store count fell over the year."
+          }
+        },
+        {
+          baslik: "Kasım'da yıllık enflasyon %30,08'e çıktı; giyim ve ayakkabıda artış %13,55 ile en düşük oldu.",
+          anlam: "Giyim fiyatları genel enflasyonun yarısından az artıyor; Ekim'de de grup %13,38 ile en düşük artışı göstermişti. Kira artışlarının üst sınırı genel enflasyona bağlı olduğundan bu fark kategori kârlılığı açısından izleniyor.",
+          ref: "veri",
+          en: {
+            baslik: "Annual inflation rose to 30.08% in November; clothing and footwear had the lowest increase at 13.55%.",
+            anlam: "Clothing prices are rising at less than half the headline rate; in October, too, the group showed the lowest increase at 13.38%. As the cap on rent increases is linked to headline inflation, this gap is watched for category profitability."
+          }
+        }
+      ],
+      ana: {
+        id: "ana",
+        kisa: "Asgari ücret",
+        kategori: "isgucu",
+        tarih: "2 Aralık",
+        tur: "Ücret süreci",
+        okumaSuresi: 2,
+        baslik: "Asgari ücret görüşmeleri 9 Aralık'ta başlıyor",
+        ozet: "Çalışma ve Sosyal Güvenlik Bakanlığı, 2027'de geçerli olacak asgari ücreti belirleyecek Asgari Ücret Tespit Komisyonu'nun ilk toplantısının 9 Aralık Çarşamba saat 11.00'de Bakanlık'ta yapılacağını 2 Aralık'ta duyurdu. Bakanlık, işçi tarafını temsilen TÜRK-İŞ'i ve işveren tarafını temsilen Türkiye İşveren Sendikaları Konfederasyonu'nu (TİSK) toplantıya davet etti.",
+        ek: "Komisyon işçi, işveren ve hükümetten beşer temsilciyle 15 üyeden oluşuyor. TÜRK-İŞ, 1 Aralık'ta yayımladığı Asgari Ücret kitabında gerekli düzenlemeler yapılmadığı sürece komisyon çalışmalarına katılmayacağını yineledi; konfederasyon geçen yılki toplantılara da katılmamıştı. 2026 asgari ücreti, 12–23 Aralık 2025 arasında yapılan üç toplantının ardından %27 artışla net 28.075,50 TL, brüt 33.030 TL olarak belirlenmişti.",
+        onemi: "Mağaza çalışanlarının yoğun olduğu moda perakendesinde asgari ücret kararı, 2027 ücret bütçesinin temel girdilerinden biri. Geçen yılın takvimi tekrarlanırsa karar Aralık'ın ikinci yarısında netleşecek; bu da Ocak'taki ücret ve fiyat kararlarına kısa bir hazırlık süresi bırakıyor. DİSK'in ve giyim sanayicileri derneği TGSD'nin (Sayı 7) yılda iki artış önerisi, ara artış sorusunun bu yıl da gündemde olduğunu gösteriyor.",
+        bolumler: [
+          {
+            baslik: "Tarafların bu haftaki açıklamaları",
+            maddeler: [
+              "DİSK (2 Aralık): 2027 için TL olarak bir rakam açıklamadı; enflasyon tek haneye inene kadar asgari ücretin yılda en az iki kez güncellenmesini, ilk gelir vergisi dilimi oranının %10'a indirilmesini ve ücretlerden kesilen damga vergisinin kaldırılmasını istedi.",
+              "DİSK'e göre özel sektörde her 10 işçiden 4'ü asgari ücret ve civarında ücret alıyor.",
+              "TÜRK-İŞ (30 Kasım): Ankara'da dört kişilik bir ailenin açlık sınırı Kasım'da 39.507,96 TL, yoksulluk sınırı 128.690,42 TL; bekâr bir çalışanın aylık yaşama maliyeti 50.998,76 TL."
+            ]
+          },
+          {
+            baslik: "Geçen yılın takvimi ve kararı",
+            maddeler: [
+              "İlk toplantı: 12 Aralık 2025 · Karar: 23 Aralık 2025 · Toplam 3 toplantı.",
+              "Artış: %27 · Net: 28.075,50 TL · Brüt: 33.030 TL · Yürürlük: 1 Ocak 2026."
+            ]
+          }
+        ],
+        not: "Asgari Ücret Tespit Komisyonu: Asgari ücreti belirleyen; işçi, işveren ve hükümet temsilcilerinden oluşan kurul. TİSK: Türkiye İşveren Sendikaları Konfederasyonu. Açlık sınırı: TÜRK-İŞ'in hesabına göre dört kişilik bir ailenin sağlıklı ve dengeli beslenmesi için gereken aylık gıda harcaması. Yoksulluk sınırı: Gıda harcamasına giyim, konut, ulaşım, eğitim ve sağlık gibi diğer zorunlu harcamaların eklenmesiyle bulunan toplam.",
+        kapak: {
+          gorsel: "kapak-sayi8.jpg",
+          gorselAciklama: "Solda bir masanın arkasında yan yana duran lavanta, pembe ve nane yeşili üç insan figürü; ortada bir günü pembe renkle işaretlenip sarı bir halkayla çevrelenmiş yarı saydam bir takvim; sağda bir kefesinde sarı madeni paralar, diğer kefesinde nane yeşili bir alışveriş çantası bulunan bir terazi",
+          en: { gorselAciklama: "On the left, three lavender, pink and mint-green human figures standing side by side behind a table; in the centre, a translucent calendar with one day marked in pink and circled in yellow; on the right, a balance scale with yellow coins on one pan and a mint-green shopping bag on the other" }
+        },
+        kaynaklar: [
+          {
+            ad: "CNN Türk (AA) · Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta yapacak",
+            url: "https://www.cnnturk.com/yerel-haberler/ankara/asgari-ucret-tespit-komisyonu-ilk-toplantisini-9-aralikta-yapacak-3500495",
+            tip: "ikinci",
+            en: { ad: "CNN Türk (AA) · Minimum Wage Determination Commission to hold first meeting on 9 December" }
+          },
+          {
+            ad: "Bloomberg HT · Asgari ücret toplantısının ilk tarihi belli oldu",
+            url: "https://www.bloomberght.com/asgari-ucret-toplantisinin-ilk-tarihi-belli-oldu-3796295",
+            tip: "ikinci",
+            en: { ad: "Bloomberg HT · Date of first minimum wage meeting announced" }
+          },
+          {
+            ad: "Çalışma ve Sosyal Güvenlik Bakanlığı · 2026 asgari ücreti belirlendi",
+            url: "https://www.csgb.gov.tr/adsp/haberler/23122025/",
+            tip: "resmi",
+            en: { ad: "Ministry of Labour and Social Security · 2026 minimum wage set" }
+          },
+          {
+            ad: "DİSK · 2027 asgari ücret açıklaması",
+            url: "https://disk.org.tr/2026/12/asgari-degil-insanca-yasanacak-ucret-2/",
+            tip: "resmi",
+            en: { ad: "DİSK · Statement on the 2027 minimum wage" }
+          },
+          {
+            ad: "TÜRK-İŞ · Kasım 2026 açlık ve yoksulluk sınırı",
+            url: "https://www.turkis.org.tr/turk-is-kasim-2026-aclik-ve-yoksulluk-siniri/",
+            tip: "resmi",
+            en: { ad: "TÜRK-İŞ · November 2026 hunger and poverty lines" }
+          },
+          {
+            ad: "Evrensel · TÜRK-İŞ'in Asgari Ücret kitabı yayımlandı",
+            url: "https://www.evrensel.net/haber/6012050/turk-is-in-asgari-ucret-kitabi-yayimlandi",
+            tip: "ikinci",
+            en: { ad: "Evrensel · TÜRK-İŞ publishes its Minimum Wage book" }
+          },
+          {
+            ad: "Habertürk · Asgari ücrette ilk toplantı tarihi belli oldu",
+            url: "https://www.haberturk.com/ekonomi/son-dakika-asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-3931712",
+            tip: "ikinci",
+            en: { ad: "Habertürk · Date of first minimum wage meeting set" }
+          }
+        ],
+        en: {
+          kisa: "Minimum wage",
+          tarih: "2 Dec",
+          tur: "Wage process",
+          baslik: "Minimum wage talks begin on 9 December",
+          ozet: "The Ministry of Labour and Social Security announced on 2 December that the first meeting of the Minimum Wage Determination Commission, which will set the minimum wage for 2027, will be held at the Ministry at 11:00 on Wednesday, 9 December. The Ministry invited TÜRK-İŞ, representing workers, and the Turkish Confederation of Employer Associations (TİSK), representing employers.",
+          ek: "The commission has 15 members, five each from workers, employers and the government. In its Minimum Wage book published on 1 December, TÜRK-İŞ repeated that it will not take part in the commission's work unless the necessary changes are made; the confederation also stayed away from last year's meetings. The 2026 minimum wage was set after three meetings held between 12 and 23 December 2025, with a 27% increase to ₺28,075.50 net and ₺33,030 gross.",
+          onemi: "In fashion retail, where store employees make up much of the workforce, the minimum wage decision is one of the main inputs into the 2027 wage budget. If last year's timetable is repeated, the decision will become clear in the second half of December, leaving a short preparation period for wage and price decisions in January. The proposals from DİSK and the clothing manufacturers' association TGSD (Issue 7) for two increases a year show that the question of an interim increase is on the agenda again this year.",
+          bolumler: [
+            {
+              baslik: "What the parties said this week",
+              maddeler: [
+                "DİSK (2 December): did not announce a lira figure for 2027; it called for the minimum wage to be updated at least twice a year until inflation falls to single digits, for the first income tax bracket rate to be cut to 10% and for the stamp duty deducted from wages to be abolished.",
+                "According to DİSK, 4 in 10 private-sector workers earn the minimum wage or close to it.",
+                "TÜRK-İŞ (30 November): in November the hunger line for a family of four in Ankara was ₺39,507.96 and the poverty line ₺128,690.42; the monthly cost of living for a single employee was ₺50,998.76."
+              ]
+            },
+            {
+              baslik: "Last year's timetable and decision",
+              maddeler: [
+                "First meeting: 12 December 2025 · Decision: 23 December 2025 · Three meetings in total.",
+                "Increase: 27% · Net: ₺28,075.50 · Gross: ₺33,030 · Effective: 1 January 2026."
+              ]
+            }
+          ],
+          not: "Minimum Wage Determination Commission: the board, made up of worker, employer and government representatives, that sets the minimum wage. TİSK: the Turkish Confederation of Employer Associations. Hunger line: according to TÜRK-İŞ's calculation, the monthly food spending a family of four needs for a healthy, balanced diet. Poverty line: the total obtained by adding other essential spending such as clothing, housing, transport, education and health to food spending."
+        }
+      },
+      haberler: [
+        {
+          id: "h1",
+          kisa: "Inditex",
+          kategori: "moda",
+          tarih: "2 Aralık",
+          tur: "Şirket sonuçları",
+          baslik: "Inditex'te satışlar dokuz ayda %8,4, Kasım'da %8 arttı",
+          ozet: "Zara'nın sahibi Inditex'in 2 Aralık'ta açıkladığı sonuçlara göre Şubat–Ekim döneminde satışlar %8,4 artışla 30,5 milyar euroya ulaştı; sabit kurla artış %9,3 oldu. Net kâr %7,8 artışla 5 milyar euro oldu, brüt marj 0,25 puan artarak %59,9'a yükseldi. Şirketin açıklamasına göre mağaza ve online satışlar 1–28 Kasım arasında sabit kurla geçen yılın aynı dönemine göre %8 arttı.",
+          ek: "Ağustos–Ekim çeyreğinde satışlar %9,7 artışla 10,8 milyar euro oldu. Şirketin mağaza sayısı Ekim sonunda 5.463'tü; bir yıl önce 5.527'ydi. Şirket, sonbahar–kış koleksiyonlarının müşteriler tarafından çok iyi karşılandığını ve satışların hem mağazalarda hem online kanalda olumlu seyrettiğini belirtti. Retail Gazette'in aktardığına göre Inditex, yıllık brüt marjın geçen yılın 50 baz puan yakınında kalmasını bekliyor; Orta Doğu'daki aksaklıklar ise taşıma maliyetlerini artırdı.",
+          onemi: "Inditex'te satışlar mağaza sayısı azalırken büyümeye devam etti; şirkete göre büyüme hem mağazalardan hem online kanaldan geldi. Kasım'ın ilk dört haftasındaki %8'lik artış ise sabit kurla %9,4 olan üçüncü çeyrek büyümesinin biraz altında; Retail Gazette de büyümenin Noel öncesinde yavaşladığını yazdı.",
+          not: "Sabit kur: Kur değişimlerinin etkisi çıkarılarak hesaplanan büyüme. Brüt marj: Satış gelirinden satılan malın maliyeti düşüldükten sonra kalan tutarın satışlara oranı. Baz puan: Yüzde puanın yüzde biri; 50 baz puan 0,5 puana eşittir.",
+          kaynaklar: [
+            {
+              ad: "Inditex (6ix) · Dokuz aylık sonuç açıklaması",
+              url: "https://6ix.com/news/inditex-other-relevant-information-the-company-submits-information-on-the-results-for-the-interim-nine-months-2026-on-business-and-financial-situation",
+              tip: "ikinci",
+              en: { ad: "Inditex (6ix) · Nine-month results release" }
+            },
+            {
+              ad: "Retail Gazette · Inditex dokuz aylık satışlarını 30,5 milyar euroya çıkardı",
+              url: "https://www.retailgazette.co.uk/blog/2026/12/zara-owner-inditex-lifts-nine-month-sales-to-e30-5bn-as-profits-rise/",
+              tip: "ikinci",
+              en: { ad: "Retail Gazette · Zara owner Inditex lifts nine-month sales to €30.5bn" }
+            },
+            {
+              ad: "World Footwear · Inditex dokuz aylık sonuçları",
+              url: "https://www.worldfootwear.com/news/inditex-reports-strong-ninemonths-results/11934.html",
+              tip: "ikinci",
+              en: { ad: "World Footwear · Inditex nine-month results" }
+            },
+            {
+              ad: "Mundiario · Inditex sonuçları piyasada olumlu karşılandı",
+              url: "https://www.mundiario.com/economia/inditex-recupera-favor-bolsa-resultados-que-convencen-mercado/20261202125623456203.html",
+              tip: "ikinci",
+              en: { ad: "Mundiario · Inditex results well received by the market" }
+            }
+          ],
+          en: {
+            kisa: "Inditex",
+            tarih: "2 Dec",
+            tur: "Company results",
+            baslik: "Inditex sales up 8.4% in nine months, 8% in November",
+            ozet: "According to results published by Zara owner Inditex on 2 December, sales rose 8.4% to €30.5 billion in February–October; growth at constant currency was 9.3%. Net profit rose 7.8% to €5 billion, and gross margin rose 0.25 points to 59.9%. According to the company, store and online sales rose 8% at constant currency between 1 and 28 November compared with the same period last year.",
+            ek: "In the August–October quarter, sales rose 9.7% to €10.8 billion. The company had 5,463 stores at the end of October, compared with 5,527 a year earlier. The company said its autumn–winter collections had been very well received by customers and that sales performed well both in stores and online. According to Retail Gazette, Inditex expects full-year gross margin to stay within 50 basis points of last year's level, while disruption in the Middle East raised transport costs.",
+            onemi: "At Inditex, sales kept growing while the store count fell; according to the company, growth came from both stores and online. The 8% rise in the first four weeks of November, however, is slightly below the 9.4% constant-currency growth of the third quarter; Retail Gazette also wrote that growth eased in the run-up to Christmas.",
+            not: "Constant currency: growth calculated after removing the effect of exchange-rate changes. Gross margin: the share of sales remaining after deducting the cost of goods sold. Basis point: one hundredth of a percentage point; 50 basis points equal 0.5 points."
+          }
+        },
+        {
+          id: "h2",
+          kisa: "Victoria's Secret",
+          kategori: "icgiyim",
+          tarih: "2–3 Aralık",
+          tur: "Şirket sonuçları",
+          baslik: "Victoria's Secret'ın satışları %11,2 arttı, Adore Me kapanıyor",
+          ozet: "Victoria's Secret & Co., 3 Aralık'ta açıkladığı Ağustos–Ekim dönemi sonuçlarında net satışlarının yıllık %11,2 artışla 1,64 milyar dolara çıktığını, benzer satışların %10 arttığını bildirdi ve yıllık satış beklentisini yükseltti. Şirket ayrıca yaklaşık dört yıl önce 400 milyon dolara satın aldığı iç giyim markası Adore Me'nin faaliyetlerine son veriyor; sürecin 2027'nin ortasında tamamlanması bekleniyor.",
+          ek: "Mağazalarda benzer satışlar %10, uluslararası satışlar %21,6 arttı. Retail Dive'a göre finans ve operasyon direktörü Scott Sekella analist toplantısında \"Adore Me'nin faaliyetlerini sonlandırmaya karar verdik\" dedi ve şirketin Victoria's Secret, PINK ve güzellik işlerine odaklanmak istediğini söyledi. Aynı hafta American Eagle Outfitters'ın iç giyim ve aktif giyim markası Aerie'de (OFFLINE dahil) gelir %22, benzer satışlar %18 arttı; grubun ana markası American Eagle'da benzer satışlar %1 geriledi.",
+          onemi: "ABD'de iki büyük iç giyim markasında satışlar yılın en yoğun dönemi öncesinde güçlü seyrediyor; Victoria's Secret'ta artış yalnızca online değil, mağazalarda da görüldü. Adore Me kararı, kategorinin büyük bir oyuncusunun satın aldığı bir markadan çıkıp ana markalarına yoğunlaştığı bir örnek.",
+          not: "Benzer satışlar: En az bir yıldır açık olan mağazalar ve online kanaldaki satışların yıllık değişimi; yeni açılan mağazaların etkisini dışarıda bırakır. Franchise: Markanın bir iş ortağı tarafından o ortağın yatırımıyla işletilmesi.",
+          kaynaklar: [
+            {
+              ad: "Victoria's Secret & Co. · 2026 üçüncü çeyrek sonuçları",
+              url: "https://www.globenewswire.com/news-release/2026/12/03/3414619/0/en/victoria-s-secret-co-reports-third-quarter-2026-results.html",
+              tip: "resmi",
+              en: { ad: "Victoria's Secret & Co. · Third quarter 2026 results" }
+            },
+            {
+              ad: "Retail Dive · Victoria's Secret, Adore Me'yi kapatıyor",
+              url: "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/",
+              tip: "ikinci",
+              en: { ad: "Retail Dive · Victoria's Secret shuts down Adore Me" }
+            },
+            {
+              ad: "American Eagle Outfitters · 2026 üçüncü çeyrek sonuçları",
+              url: "https://investors.ae.com/press-releases/news-details/2026/AEO-Inc--Reports-Third-Quarter-Fiscal-2026-Results/default.aspx",
+              tip: "resmi",
+              en: { ad: "American Eagle Outfitters · Third quarter fiscal 2026 results" }
+            }
+          ],
+          en: {
+            kisa: "Victoria's Secret",
+            tarih: "2–3 Dec",
+            tur: "Company results",
+            baslik: "Victoria's Secret sales up 11.2%; Adore Me to close",
+            ozet: "Victoria's Secret & Co. reported in its August–October results on 3 December that net sales rose 11.2% year on year to $1.64 billion and comparable sales rose 10%, and raised its full-year sales guidance. The company is also winding down Adore Me, the intimates brand it acquired about four years ago for $400 million; the process is expected to be completed by mid-2027.",
+            ek: "Comparable store sales rose 10% and international sales 21.6%. According to Retail Dive, Chief Financial and Operating Officer Scott Sekella said on the analyst call, \"We have decided to wind down business operations for Adore Me,\" adding that the company wants to focus on its Victoria's Secret, PINK and beauty businesses. In the same week, revenue at Aerie (including OFFLINE), the intimates and activewear brand of American Eagle Outfitters, rose 22% and comparable sales 18%; comparable sales at the group's main brand, American Eagle, fell 1%.",
+            onemi: "Sales at two large US intimates brands are strong ahead of the busiest period of the year; at Victoria's Secret, growth came not only online but also in stores. The Adore Me decision is an example of a major player in the category exiting an acquired brand to focus on its core brands.",
+            not: "Comparable sales: the annual change in sales at stores open for at least a year and online; it excludes the effect of newly opened stores. Franchise: a brand operated by a business partner with that partner's investment."
+          }
+        },
+        {
+          id: "h3",
+          kisa: "AVM görünümü",
+          kategori: "tr",
+          tarih: "2–3 Aralık",
+          tur: "Sektör değerlendirmesi",
+          baslik: "AYD Başkanı: 2027'nin ilk yarısı zor geçebilir",
+          ozet: "Mall Report ve Bisektör'ün 2–3 Aralık'ta aktardığına göre Alışveriş Merkezleri ve Yatırımcıları Derneği (AYD) Başkanı Nuri Şapkacı, 2027'nin ilk yarısının markalar ve yatırımcılar için zor geçebileceğini ve bu dönemde ciro artışlarının enflasyonun altında kalmasının beklendiğini söyledi. Şapkacı'ya göre yılın son çeyreğinde enflasyonun gerilemesi ve tüketici güveninin toparlanmasıyla alışveriş eğilimi güçlenebilir.",
+          ek: "Şapkacı, adını vermediği Asya merkezli büyük bir tekstil markasının Türkiye yatırım planını ertelediğini, markanın önümüzdeki iki yıl Türkiye'ye girmeyi düşünmediğini ve kararını üçüncü yıldan itibaren yeniden değerlendirebileceğini aktardı. Haberlere göre performansı yüksek AVM'ler büyük ölçüde dolu, mağaza açmak isteyen yerli ve yabancı markalar sırada bekliyor; İstanbul, Ankara ve İzmir'de nitelikli kiralama alanı bulmak zorlaşıyor. Şapkacı'nın açıklamaları haberlerde dolaylı olarak aktarıldı.",
+          onemi: "Değerlendirme bir sektör derneği başkanına ait, bir veri değil. Ertelenen yatırım yeni bir uluslararası rakibin pazara girişinin gecikmesi anlamına geliyor; iyi AVM'lerde boş alan bulmanın zorlaşması ise kira görüşmelerinde dengenin hangi tarafa kaydığı sorusunu gündeme getiriyor.",
+          not: "AYD: Alışveriş Merkezleri ve Yatırımcıları Derneği; AVM ciro ve ziyaretçi endekslerini yayımlayan sektör kuruluşu. Nitelikli kiralama alanı: Ziyaretçi ve ciro performansı yüksek AVM'lerdeki kiralanabilir mağaza alanı.",
+          kaynaklar: [
+            {
+              ad: "Mall Report · AYD Başkanı Nuri Şapkacı, reel büyüme için 2028'i işaret etti",
+              url: "https://mallreport.com.tr/ayd-baskani-nuri-sapkaci-avm-sektorunde-reel-buyume-icin-2028i-isaret-etti/",
+              tip: "ikinci",
+              en: { ad: "Mall Report · AYD Chairman Nuri Şapkacı points to 2028 for real growth" }
+            },
+            {
+              ad: "Bisektör · AYD Başkanı Nuri Şapkacı'nın değerlendirmesi",
+              url: "https://www.bisektor.com/ayd-baskani-nuri-sapkaci/",
+              tip: "ikinci",
+              en: { ad: "Bisektör · Assessment by AYD Chairman Nuri Şapkacı" }
+            }
+          ],
+          en: {
+            kisa: "Mall outlook",
+            tarih: "2–3 Dec",
+            tur: "Industry assessment",
+            baslik: "AYD chairman: first half of 2027 may be difficult",
+            ozet: "According to Mall Report and Bisektör on 2–3 December, Nuri Şapkacı, Chairman of the Council of Shopping Centers – Türkiye (AYD), said the first half of 2027 may be difficult for brands and investors and that turnover growth is expected to stay below inflation in this period. According to Şapkacı, the inclination to shop may strengthen in the last quarter of the year as inflation falls and consumer confidence recovers.",
+            ek: "Şapkacı said that a large Asia-based textile brand, which he did not name, has postponed its investment plan for Türkiye, does not plan to enter the country in the next two years and may reconsider its decision from the third year. According to the reports, high-performing malls are largely full, domestic and foreign brands wanting to open stores are waiting in line, and finding quality leasable space in Istanbul, Ankara and Izmir is becoming harder. Şapkacı's remarks were reported indirectly.",
+            onemi: "The assessment comes from the chairman of an industry association and is not data. The postponed investment means a new international competitor's entry into the market is delayed; the growing difficulty of finding vacant space in good malls raises the question of which way the balance is shifting in rent negotiations.",
+            not: "AYD: the Council of Shopping Centers – Türkiye, the industry body that publishes mall turnover and visitor indices. Quality leasable space: leasable store space in malls with high visitor and turnover performance."
+          }
+        },
+        {
+          id: "h4",
+          kisa: "LPP",
+          kategori: "moda",
+          tarih: "3 Aralık",
+          tur: "Şirket sonuçları",
+          baslik: "LPP, maliyet artışıyla 2027'de brüt marj düşüşü bekliyor",
+          ozet: "Polonyalı moda perakendecisi LPP'nin (Reserved, Sinsay) 3 Aralık'ta yayımladığı rapora göre şirket 2027 için brüt marj beklentisini %55–56 olarak açıkladı; Reuters'a göre 2026 için beklenti yaklaşık %58. Şirket düşüşün nedenleri olarak daha az elverişli dolar/zloti kurunu, Asya'daki alım fiyatlarının ve deniz navlununun artmasını ve Sinsay markasının satışlardaki payının büyümesini gösterdi; bu etkinin bir kısmının aktif fiyat yönetimiyle dengelenmesi hedefleniyor.",
+          ek: "Ağustos–Ekim çeyreğinde gelir %20,8 artışla 7,4 milyar zlotiye, online satışlar %22,3 artışla 2,1 milyar zlotiye ulaştı; mağazalarda benzer satışlar %4,4 arttı; şirket çeyrekte 135 mağaza açtı. 1 Kasım–1 Aralık arasında satışlar sabit kurla %24, online satışlar %28 arttı; aynı dönemde benzer mağaza satışları %4,6 arttı. Reuters, online büyümedeki hızlanmanın AB'nin Temmuz'da 150 euronun altındaki e-ticaret paketlerine getirdiği 3 euroluk sabit ücretin ardından geldiğine dikkat çekti; şirket bu konuda bir değerlendirme yapmadı.",
+          onemi: "LPP örneğinde 2027 maliyet baskısının kaynakları Asya'daki alım fiyatları, deniz navlunu ve kur olarak sıralanıyor; bunlar Uzak Asya'dan ürün alan perakendecilerin de izlediği kalemler. Şirket, marj kaybının bir kısmını fiyat yönetimiyle karşılamayı hedefliyor.",
+          not: "Navlun: Malın taşınması için ödenen ücret. Brüt marj: Satış gelirinden satılan malın maliyeti düşüldükten sonra kalan tutarın satışlara oranı. Zloti: Polonya'nın para birimi.",
+          kaynaklar: [
+            {
+              ad: "LPP · 2026 üçüncü çeyrek ara dönem raporu",
+              url: "https://www.lpp.com/wp-content/uploads/2026/12/Consolidated-Interim-Report-for-3Q-2026.pdf",
+              tip: "resmi",
+              en: { ad: "LPP · Consolidated interim report for Q3 2026" }
+            },
+            {
+              ad: "Reuters (Euronext) · LPP 2027 satış hedefini yükseltti",
+              url: "https://live.euronext.com/en/financial-news/polands-lpp-raises-2027-sales-goal-online-growth-picks-after-new-eu-parcel-duty",
+              tip: "ikinci",
+              en: { ad: "Reuters (Euronext) · Poland's LPP raises 2027 sales goal" }
+            }
+          ],
+          en: {
+            kisa: "LPP",
+            tarih: "3 Dec",
+            tur: "Company results",
+            baslik: "LPP expects lower gross margin in 2027 on rising costs",
+            ozet: "According to the report published on 3 December by Polish fashion retailer LPP (Reserved, Sinsay), the company set its gross margin guidance for 2027 at 55–56%; according to Reuters, the guidance for 2026 is about 58%. The company cited a less favourable dollar/zloty rate, higher purchase prices in Asia and higher sea freight rates, and the growing share of its Sinsay brand in sales as reasons for the decline; it aims to offset part of the effect through active price management.",
+            ek: "In the August–October quarter, revenue rose 20.8% to 7.4 billion zlotys and online sales rose 22.3% to 2.1 billion zlotys; like-for-like store sales rose 4.4%; the company opened 135 stores in the quarter. Between 1 November and 1 December, sales rose 24% and online sales 28% at constant currency; like-for-like sales rose 4.6% in the same period. Reuters noted that the acceleration in online growth came after the EU introduced a flat €3 fee in July on e-commerce parcels worth under €150; the company did not comment on this.",
+            onemi: "In LPP's case, the sources of cost pressure in 2027 are listed as purchase prices in Asia, sea freight and the exchange rate; these are also items watched by retailers buying products from the Far East. The company aims to offset part of the margin loss through price management.",
+            not: "Freight: the fee paid to transport goods. Gross margin: the share of sales remaining after deducting the cost of goods sold. Zloty: Poland's currency."
+          }
+        },
+        {
+          id: "h5",
+          kisa: "DeFacto",
+          kategori: "tr",
+          tarih: "3 Aralık",
+          tur: "Yeni iş alanı",
+          baslik: "DeFacto, Saruhan Holding ile kahve işine giriyor",
+          ozet: "Fortune Türkiye'nin 3 Aralık'ta aktardığına göre DeFacto, Saruhan Holding ile ortaklık kurarak kahve perakendesine girdi. İlk nokta olan De'Longhi Coffee Lounge, DeFacto'nun Koru Florya mağazasında açıldı. Şirketlerin açıklamasına göre iki grup premium kahve segmentinde 100 milyon TL'lik yatırım planlıyor ve 2030 sonuna kadar mağaza içi ve franchise modelleriyle 40 noktaya ulaşmayı, 240 kişiye kadar istihdam sağlamayı hedefliyor.",
+          ek: "DeFacto CEO'su İhsan Ateş, \"DeFacto olarak büyümeyi yalnızca mağaza sayımızı ya da faaliyet gösterdiğimiz ülke sayısını artırmak olarak görmüyoruz\" dedi; Ateş, modeli Türkiye'de kanıtladıktan sonra güçlü oldukları yurt dışı pazarlara taşımayı umduklarını söyledi.",
+          onemi: "Bir moda perakendecisinin mağazasının içinde giyim dışı bir kategoriye yer açması, ziyaret sıklığına ve mağazada geçirilen süreye etkisi açısından izlenecek bir örnek. Şirket bu etkiye dair bir hedef ya da rakam açıklamadı; yatırım ve hedefler şirketin beyanına dayanıyor.",
+          not: "Franchise: Markanın bir iş ortağı tarafından o ortağın yatırımıyla işletilmesi. Mağaza içi model: Kafenin mevcut bir mağazanın içinde açılması.",
+          kaynaklar: [
+            {
+              ad: "Fortune Türkiye · DeFacto'dan kahve sektörüne yatırım",
+              url: "https://www.fortuneturkey.com/defactodan-kahve-sektorune-yatirim",
+              tip: "ikinci",
+              en: { ad: "Fortune Türkiye · DeFacto invests in the coffee sector" }
+            }
+          ],
+          en: {
+            kisa: "DeFacto",
+            tarih: "3 Dec",
+            tur: "New business line",
+            baslik: "DeFacto enters coffee business with Saruhan Holding",
+            ozet: "According to Fortune Türkiye on 3 December, DeFacto has entered coffee retail through a partnership with Saruhan Holding. The first outlet, De'Longhi Coffee Lounge, opened in DeFacto's Koru Florya store. According to the companies, the two groups plan an investment of ₺100 million in the premium coffee segment and aim to reach 40 locations and employ up to 240 people by the end of 2030, through in-store and franchise models.",
+            ek: "DeFacto CEO İhsan Ateş said, \"At DeFacto, we do not see growth only as increasing the number of our stores or the countries we operate in\"; Ateş said they hope to take the model to their strong international markets after proving it in Türkiye.",
+            onemi: "A fashion retailer making room for a non-clothing category inside its store is an example to watch for its effect on visit frequency and time spent in store. The company did not announce any target or figure for this effect; the investment and targets are based on the company's statement.",
+            not: "Franchise: a brand operated by a business partner with that partner's investment. In-store model: a café opened inside an existing store."
+          }
+        },
+        {
+          id: "h6",
+          kisa: "İngiltere Black Friday",
+          kategori: "eticaret",
+          tarih: "4 Aralık",
+          tur: "Sektör verisi",
+          baslik: "İngiltere'de Black Friday'de mağaza ziyaretleri %9,9 düştü",
+          ozet: "İngiliz Perakende Konsorsiyumu (BRC) ve Sensormatic'in 4 Aralık'ta yayımlanan verilerine göre İngiltere'de Black Friday'de (27 Kasım) mağaza ziyaretleri yıllık %9,9, ana caddelerde %15 düştü. Kasım genelinde düşüş %4 oldu ve ziyaretler üst üste sekizinci ay geriledi; BRC CEO'su Helen Dickinson, kötü havanın alışveriş isteğini azalttığını söyledi. Adobe'ye göre ise Black Friday'den Cyber Monday'e dört günde online harcama %8,6 artışla 4,12 milyar sterlinle rekor kırdı.",
+          ek: "BDO'nun 29 Kasım'da biten haftaya ait verilerine göre moda, benzer mağaza satışları artan (%3,28) tek kategori oldu; moda satışları online kanalda %4,34 artarken mağazalarda %0,85 azaldı. Adobe'ye göre giyimde ortalama indirim %24 ile tüm kategorilerin ortalaması olan %16'nın üzerindeydi. Cyber Monday'de (30 Kasım) mağaza ziyaretleri %0,4 arttı.",
+          onemi: "İngiltere örneğinde indirim döneminin en yoğun gününde müşteri mağazadan çok online kanala yöneldi; BRC düşüşte havanın etkisini vurguluyor. Modada mağaza satışları sınırlı düştü, online büyüme toplamı artıya taşıdı.",
+          not: "BRC: İngiliz Perakende Konsorsiyumu, İngiltere'deki perakendecilerin sektör kuruluşu. Cyber Monday: Black Friday'i izleyen ve online indirimlerin öne çıktığı pazartesi.",
+          kaynaklar: [
+            {
+              ad: "Western Morning News (PA) · Black Friday ana caddelere canlılık getirmedi",
+              url: "https://westernmorning.news/2026/12/04/black-friday-fails-to-boost-high-street-as-shoppers-stay-at-home/",
+              tip: "ikinci",
+              en: { ad: "Western Morning News (PA) · Black Friday fails to boost high street as shoppers stay at home" }
+            },
+            {
+              ad: "FashionUnited · BDO: Black Friday haftasında İngiltere satışları %1,57 arttı",
+              url: "https://fashionunited.uk/news/business/uk-high-street-sales-rise-1-57-percent-during-final-week-of-black-friday/2026120491727",
+              tip: "ikinci",
+              en: { ad: "FashionUnited · BDO: UK high street sales rise 1.57% in Black Friday week" }
+            },
+            {
+              ad: "Retail Gazette · Black Friday hafta sonunda online harcama 4,12 milyar sterlin",
+              url: "https://www.retailgazette.co.uk/blog/2026/12/uk-shoppers-spend-record-4-12bn-online-over-black-friday-weekend/",
+              tip: "ikinci",
+              en: { ad: "Retail Gazette · UK shoppers spend record £4.12bn online over Black Friday weekend" }
+            }
+          ],
+          en: {
+            kisa: "UK Black Friday",
+            tarih: "4 Dec",
+            tur: "Industry data",
+            baslik: "UK store visits fell 9.9% on Black Friday",
+            ozet: "According to data from the British Retail Consortium (BRC) and Sensormatic published on 4 December, store visits in the UK fell 9.9% year on year on Black Friday (27 November) and 15% on high streets. Over November as a whole visits fell 4%, the eighth consecutive monthly decline; BRC chief executive Helen Dickinson said bad weather dampened shoppers' appetites. According to Adobe, online spending over the four days from Black Friday to Cyber Monday rose 8.6% to a record £4.12 billion.",
+            ek: "According to BDO data for the week ending 29 November, fashion was the only category with growth in like-for-like sales (3.28%); fashion sales rose 4.34% online and fell 0.85% in stores. According to Adobe, the average discount on clothing was 24%, above the 16% average across all categories. Store visits rose 0.4% on Cyber Monday (30 November).",
+            onemi: "In the UK's case, on the busiest day of the sales period customers turned to online rather than stores; the BRC stresses the effect of the weather on the decline. In fashion, store sales fell slightly and online growth lifted the total into positive territory.",
+            not: "BRC: the British Retail Consortium, the industry body for UK retailers. Cyber Monday: the Monday after Black Friday, known for online discounts."
+          }
+        }
+      ],
+      takipte: [
+        {
+          baslik: "Hazır giyim ihracatı Kasım'da yıllık %12,8 azaldı",
+          kategori: "tr",
+          tarih: "3 Aralık",
+          onceki: { no: 4, id: "h1" },
+          simdi: "TİM verilerine göre toplam ihracat Kasım'da yıllık %9,1 artışla 24,56 milyar dolara çıkarken hazır giyim ve konfeksiyon ihracatı yıllık %12,8 düşüşle yaklaşık 1,12 milyar dolara geriledi. Tekstil ve hammaddeleri ihracatı ise %6,2 artışla yaklaşık 787 milyon dolar oldu.",
+          kaynaklar: [
+            {
+              ad: "Strateji ve Bütçe Başkanlığı · 2026 Kasım geçici dış ticaret verileri",
+              url: "https://www.sbb.gov.tr/?p=65994",
+              tip: "resmi",
+              en: { ad: "Presidency of Strategy and Budget · November 2026 preliminary foreign trade data" }
+            },
+            {
+              ad: "Foreks (AA) · Otomotiv Kasım'da ihracatta ilk sırada",
+              url: "https://www.foreks.com/haber/detay/6b114e0317f2ed02528b8e3c/AA/tr/otomotiv-endustrisi-kasimda-3-4-milyar-dolarlik-ihracatla-ilk-sirada-yer-aldi-03-12-26/",
+              tip: "ikinci",
+              en: { ad: "Foreks (AA) · Automotive tops exports in November" }
+            },
+            {
+              ad: "Etki Haber · Bolat: Kasım'da ihracat %9,1 arttı",
+              url: "https://www.etkihaber.com/ticaret-bakani-bolat-kasimda-mal-ihracati-gecen-yilin-ayni-donemine-gore-yuzde-91-335095h.htm",
+              tip: "ikinci",
+              en: { ad: "Etki Haber · Bolat: exports rose 9.1% in November" }
+            }
+          ],
+          en: {
+            baslik: "Clothing exports fell 12.8% year on year in November",
+            tarih: "3 Dec",
+            simdi: "According to TİM data, total exports rose 9.1% year on year to $24.56 billion in November, while exports of ready-made clothing and apparel fell 12.8% to about $1.12 billion. Exports of textiles and raw materials rose 6.2% to about $787 million."
+          }
+        },
+        {
+          baslik: "Atıl işgücü oranı Ekim'de %31,6'ya yükseldi",
+          kategori: "isgucu",
+          tarih: "30 Kasım",
+          onceki: { no: 6, id: "veri" },
+          simdi: "TÜİK'in aylık verilerine göre mevsim etkisinden arındırılmış işsizlik oranı Ekim'de 0,1 puan azalarak %8,3'e inerken atıl işgücü oranı 0,4 puan artarak %31,6'ya yükseldi. Ortalama haftalık çalışma süresi 0,5 saat azalarak 41,8 saate indi.",
+          kaynaklar: [
+            {
+              ad: "Forbes Türkiye · Ekim 2026 işgücü verileri",
+              url: "https://www.forbes.com.tr/ekonomi/issizlik-gerilerken-atil-is-gucu-orani-yukseliyor-tuik-ekim-ayi-isszilik-oranlari",
+              tip: "ikinci",
+              en: { ad: "Forbes Türkiye · October 2026 labour force data" }
+            },
+            {
+              ad: "Endeks24 · Ekimde işsizlik %8,3'e geriledi, geniş tanımlı işsizlik yükseldi",
+              url: "https://www.endeks24.com/ekimde-issizlik-yuzde-8-3-e-gerilerken-genis-tanimli-issizlik-yukseldi",
+              tip: "ikinci",
+              en: { ad: "Endeks24 · Unemployment fell to 8.3% in October while broad unemployment rose" }
+            }
+          ],
+          en: {
+            baslik: "Labour underutilisation rate rose to 31.6% in October",
+            tarih: "30 Nov",
+            simdi: "According to TurkStat's monthly data, the seasonally adjusted unemployment rate fell 0.1 points to 8.3% in October, while the labour underutilisation rate rose 0.4 points to 31.6%. Average weekly working hours fell by 0.5 hours to 41.8."
+          }
+        }
+      ],
+      sinyal: {
+        baslik: "Mağaza alanında iki yol: büyütmek ve verimi artırmak",
+        metin: "Bu haftaki haberler, mağaza ağıyla ilgili farklı yolları yan yana gösteriyor. LPP yalnızca Ağustos–Ekim döneminde 135 mağaza açarak ağını büyütmeyi sürdürüyor. Inditex'te ise mağaza sayısı bir yılda azalırken satışlar arttı. DeFacto ise mevcut bir mağazasının içinde kahve noktası açarak mağazada yeni bir iş alanı deniyor. Türkiye'de AYD Başkanı'na göre performansı yüksek AVM'ler büyük ölçüde dolu ve yeni markalar sırada bekliyor; yani yeni mağaza açmak isteyenler için nitelikli alan kıt.",
+        dayanak: ["h4", "h1", "h5", "h3"],
+        en: {
+          baslik: "Two paths in store space: expanding and raising productivity",
+          metin: "This week's stories show different approaches to the store network side by side. LPP keeps expanding its network, opening 135 stores in August–October alone. At Inditex, by contrast, sales rose while the store count fell over the year. DeFacto is trying a new line of business in store by opening a coffee outlet inside an existing store. In Türkiye, according to the AYD chairman, high-performing malls are largely full and new brands are waiting in line; in other words, quality space is scarce for those wanting to open new stores."
+        }
+      },
+      veri: {
+        id: "veri",
+        kisa: "Kasım enflasyonu",
+        kategori: "tr",
+        tarih: "3 Aralık",
+        tur: "Resmî veri",
+        deger: "%13,55",
+        baslik: "Giyimde yıllık fiyat artışı Kasım'da %13,55 oldu",
+        metin: "TÜİK'in 3 Aralık'ta açıkladığı verilere göre tüketici fiyatları Kasım'da aylık %1,11, yıllık %30,08 arttı; yıllık enflasyon, Eylül ve Ekim'de %30'un altında kaldıktan sonra yeniden %30'u aştı. Giyim ve ayakkabı grubunda yıllık artış %13,55 ile ana harcama grupları arasında en düşük oldu; en yüksek yıllık artış %48,43 ile eğitimde görüldü.",
+        karsilastirma: [
+          { etiket: "Eğitim", deger: 48.43, en: { etiket: "Education" } },
+          { etiket: "Konut", deger: 39.82, en: { etiket: "Housing" } },
+          { etiket: "Ulaştırma", deger: 35.03, en: { etiket: "Transport" } },
+          { etiket: "Gıda", deger: 31.5, en: { etiket: "Food" } },
+          { etiket: "Genel TÜFE", deger: 30.08, en: { etiket: "Headline CPI" } },
+          { etiket: "Giyim ve ayakkabı", deger: 13.55, vurgu: true, en: { etiket: "Clothing and footwear" } }
+        ],
+        olcek: 50,
+        orneklem: "Yıllık değişim (%), Kasım 2026, seçilmiş ana harcama grupları · TÜİK, 3 Aralık 2026'da açıklandı",
+        ozet: "Kasım verilerinden öne çıkanlar:",
+        maddeler: [
+          "Aylık artış en yüksek %2,24 ile gıda ve alkolsüz içeceklerde oldu; bilgi ve iletişim grubu %0,02 düşüşle fiyatları gerileyen tek ana grup oldu.",
+          "12 aylık ortalama enflasyon Ekim'deki %31,23'ten %31,13'e indi; Endeks24'e göre bu oran, Aralık'ta yenilenen kira sözleşmelerinde artışın üst sınırını belirliyor.",
+          "Çekirdek enflasyon (C endeksi) yıllık %28,28'den %27,92'ye geriledi."
+        ],
+        onemi: "Giyimde yıllık fiyat artışı genel enflasyonun yarısından az; Ekim'de de grup %13,38 ile en düşük artışı göstermişti (Sayı 4). Kira artışlarının üst sınırı genel enflasyona bağlıyken giyim fiyatlarındaki artışın sınırlı kalması, kategori kârlılığı açısından izlenen başlıklardan biri.",
+        not: "Ana harcama grupları: TÜİK'in tüketici sepetini ayırdığı 13 grup. 12 aylık ortalama: Son 12 ayın endeks ortalamasının bir önceki 12 ayın ortalamasına göre değişimi. Çekirdek enflasyon (C): Enerji, gıda ve alkolsüz içecekler, alkollü içecekler, tütün ürünleri ve altın hariç fiyat değişimi.",
+        kaynaklar: [
+          {
+            ad: "Forbes Türkiye · Kasım 2026 enflasyon verileri",
+            url: "https://www.forbes.com.tr/ekonomi/kasim-ayi-enflasyonu-yuzde-1-11-yillik-enflasyon-yuzde-30-08-oldu",
+            tip: "ikinci",
+            en: { ad: "Forbes Türkiye · November 2026 inflation data" }
+          },
+          {
+            ad: "Endeks24 · Yıllık enflasyon Kasım'da %30,08'e çıkıp yeniden %30'u aştı",
+            url: "https://www.endeks24.com/yillik-enflasyon-kasimda-yuzde-30-08-e-cikip-yeniden-yuzde-30-u-asti",
+            tip: "ikinci",
+            en: { ad: "Endeks24 · Annual inflation rose to 30.08% in November, back above 30%" }
+          },
+          {
+            ad: "Capital · TÜİK Kasım ayı enflasyon rakamlarını açıkladı",
+            url: "https://www.capital.com.tr/haberler/tum-haberler/tuik-2026-yili-kasim-ayi-enflasyon-rakamlarini-acikladi",
+            tip: "ikinci",
+            en: { ad: "Capital · TurkStat publishes November inflation figures" }
+          },
+          {
+            ad: "Haberler.com · Kasım enflasyonu: ana harcama grupları",
+            url: "https://www.haberler.com/haber/kasim-enflasyonu-kac-cikti-20489425-haberi/",
+            tip: "ikinci",
+            en: { ad: "Haberler.com · November inflation: main expenditure groups" }
+          }
+        ],
+        en: {
+          kisa: "November inflation",
+          tarih: "3 Dec",
+          tur: "Official data",
+          deger: "13.55%",
+          baslik: "Annual clothing price rise was 13.55% in November",
+          metin: "According to data published by TurkStat on 3 December, consumer prices rose 1.11% month on month and 30.08% year on year in November; annual inflation rose above 30% again after staying below it in September and October. The annual increase in the clothing and footwear group was the lowest among the main expenditure groups at 13.55%; the highest annual increase was in education at 48.43%.",
+          orneklem: "Annual change (%), November 2026, selected main expenditure groups · TurkStat, published 3 December 2026",
+          ozet: "Highlights from the November data:",
+          maddeler: [
+            "The highest monthly increase was in food and non-alcoholic beverages at 2.24%; information and communication was the only main group where prices fell, by 0.02%.",
+            "The 12-month average inflation rate eased from 31.23% in October to 31.13%; according to Endeks24, this rate sets the cap on increases for leases renewed in December.",
+            "Annual core inflation (C index) fell from 28.28% to 27.92%."
+          ],
+          onemi: "The annual price rise in clothing is less than half the headline rate; in October, too, the group showed the lowest increase at 13.38% (Issue 4). With the cap on rent increases linked to headline inflation, the limited rise in clothing prices is one of the issues watched for category profitability.",
+          not: "Main expenditure groups: the 13 groups into which TurkStat divides the consumer basket. 12-month average: the change in the average index of the last 12 months compared with the average of the previous 12 months. Core inflation (C): price change excluding energy, food and non-alcoholic beverages, alcoholic beverages, tobacco products and gold."
+        }
+      },
+      etkinlikler: [
+        {
+          ad: "Asgari Ücret Tespit Komisyonu ilk toplantısı",
+          tur: "Toplantı",
+          baslangic: "2026-12-09",
+          bitis: "2026-12-09",
+          yer: "Ankara",
+          aciklama: "2027 asgari ücretini belirleyecek komisyon, Çalışma ve Sosyal Güvenlik Bakanlığı'nda saat 11.00'de ilk kez toplanacak.",
+          url: "https://www.cnnturk.com/yerel-haberler/ankara/asgari-ucret-tespit-komisyonu-ilk-toplantisini-9-aralikta-yapacak-3500495",
+          en: {
+            ad: "First meeting of the Minimum Wage Determination Commission",
+            tur: "Meeting",
+            yer: "Ankara",
+            aciklama: "The commission that will set the 2027 minimum wage will meet for the first time at the Ministry of Labour and Social Security at 11:00."
+          }
+        },
+        {
+          ad: "Mavi dokuz aylık sonuçları",
+          tur: "Şirket sonuçları",
+          baslangic: "2026-12-09",
+          bitis: "2026-12-09",
+          yer: "Borsa İstanbul",
+          aciklama: "Mavi, Şubat–Ekim dönemi sonuçlarını açıklayacak; şirketin finansal takvimine göre sonuç sunumu 10 Aralık'ta.",
+          url: "https://mavicompany.com/en/investor-relations/financial-calendar",
+          en: {
+            ad: "Mavi nine-month results",
+            tur: "Company results",
+            yer: "Borsa Istanbul",
+            aciklama: "Mavi will publish its February–October results; according to the company's financial calendar, the results webcast is on 10 December."
+          }
+        },
+        {
+          ad: "Merkez Bankası faiz kararı",
+          tur: "Karar günü",
+          baslangic: "2026-12-10",
+          bitis: "2026-12-10",
+          yer: "TCMB",
+          aciklama: "Para Politikası Kurulu'nun yılın son toplantısı. Ekim'deki toplantıda politika faizi %37'den %36'ya indirilmişti.",
+          url: "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Duyurular/Takvim",
+          en: {
+            ad: "Central Bank rate decision",
+            tur: "Decision day",
+            yer: "CBRT",
+            aciklama: "The Monetary Policy Committee's last meeting of the year. At the October meeting the policy rate was cut from 37% to 36%."
+          }
+        },
+        {
+          ad: "Ekim ayı perakende satışları",
+          tur: "Veri günü",
+          baslangic: "2026-12-11",
+          bitis: "2026-12-11",
+          yer: "TÜİK",
+          aciklama: "TÜİK Ekim ayı ticaret satış hacmi verilerini açıklayacak; giyimde satılan miktarın yönü görülecek.",
+          url: "https://www.foreks.com/haber/detay/69566f3367ad3132ebdf7774/PICNEWS/tr/tuik-2026-yili-veri-yayin-takvimini-acikladi-01-01-26/",
+          en: {
+            ad: "October retail sales",
+            tur: "Data release",
+            yer: "TurkStat",
+            aciklama: "TurkStat will publish October trade sales volume data, showing the direction of quantities sold in clothing."
+          }
+        },
+        {
+          ad: "Aralık ayı tüketici güveni",
+          tur: "Veri günü",
+          baslangic: "2026-12-21",
+          bitis: "2026-12-21",
+          yer: "TÜİK",
+          aciklama: "TÜİK ve Merkez Bankası'nın tüketici güven endeksi; Kasım'da endeks 86,8'e yükselmişti (Sayı 6).",
+          url: "https://www.foreks.com/haber/detay/69566f3367ad3132ebdf7774/PICNEWS/tr/tuik-2026-yili-veri-yayin-takvimini-acikladi-01-01-26/",
+          en: {
+            ad: "December consumer confidence",
+            tur: "Data release",
+            yer: "TurkStat",
+            aciklama: "The consumer confidence index of TurkStat and the Central Bank; in November the index rose to 86.8 (Issue 6)."
+          }
+        },
+        {
+          ad: "Aralık ayı enflasyonu",
+          tur: "Veri günü",
+          baslangic: "2027-01-04",
+          bitis: "2027-01-04",
+          yer: "TÜİK",
+          aciklama: "TÜİK, 2026'nın son enflasyon verisini açıklayacak. Tarih Endeks24'ün haberinden; TÜİK'in 2027 takviminden doğrulanamadı.",
+          url: "https://www.endeks24.com/yillik-enflasyon-kasimda-yuzde-30-08-e-cikip-yeniden-yuzde-30-u-asti",
+          en: {
+            ad: "December inflation",
+            tur: "Data release",
+            yer: "TurkStat",
+            aciklama: "TurkStat will publish the last inflation data of 2026. The date is taken from an Endeks24 report; it could not be verified against TurkStat's 2027 calendar.",
+            tahminiMetin: "4 January (estimated)"
+          },
+          tahmini: true,
+          tahminiMetin: "4 Ocak (tahmini)"
+        },
+        {
+          ad: "Salon International de la Lingerie ve Interfilière Paris",
+          tur: "Fuar",
+          baslangic: "2027-01-16",
+          bitis: "2027-01-18",
+          yer: "Paris",
+          aciklama: "İç giyim, ev giyimi ve mayo markaları ile bu kategorilere kumaş ve malzeme sağlayan üreticilerin bir araya geldiği uluslararası fuar; Porte de Versailles fuar alanında.",
+          url: "https://saloninternationaldelalingerie.com/salon-international-de-la-lingerie-en/",
+          en: {
+            ad: "Salon International de la Lingerie and Interfilière Paris",
+            tur: "Trade fair",
+            yer: "Paris",
+            aciklama: "International trade fair bringing together intimates, loungewear and swimwear brands and makers of fabrics and materials for these categories; at the Porte de Versailles exhibition centre."
+          }
+        }
+      ],
+      en: {
+        donem: "30 November – 6 December 2026",
+        yayin: "6 December 2026",
+        sonraki: "Sunday, 13 December",
+        gundemNotu: "2 Türkiye, 4 global"
+      }
+    },
     {
       no: 7,
       donem: "23–29 Kasım 2026",
