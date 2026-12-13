@@ -70,12 +70,470 @@ window.BULTEN = {
   },
   yeni: [],
   siradaki: {
-    no: 9,
-    donem: "7–13 Aralık 2026",
-    yayin: "13 Aralık Pazar",
-    en: { donem: "7–13 December 2026", yayin: "Sunday, 13 December" }
+    no: 10,
+    donem: "14–20 Aralık 2026",
+    yayin: "20 Aralık Pazar",
+    en: { donem: "14–20 December 2026", yayin: "Sunday, 20 December" }
   },
   sayilar: [
+    {
+      no: 9,
+      donem: "7–13 Aralık 2026",
+      yayin: "13 Aralık 2026",
+      sonraki: "20 Aralık Pazar",
+      okuma: 6,
+      gundemNotu: "2 Türkiye, 1 dünya",
+      birDakika: [
+        {
+          baslik: "Mavi, \"zayıflayan talep\" gerekçesiyle 2026 FAVÖK marjı hedefini %17 ±0,5'e indirdi; dokuz aylık gelir reel olarak %2,7 azaldı.",
+          anlam: "Borsada işlem gören büyük bir moda perakendecisi, tüketici harcamalarındaki baskının üçüncü çeyrekte belirginleştiğini söylüyor. Şirket Türkiye'deki net yeni mağaza hedefini de 15'ten 12'ye çekti.",
+          ref: "ana",
+          en: {
+            baslik: "Mavi cut its 2026 EBITDA margin target to 17% ±0.5, citing \"weakening demand\"; nine-month revenue fell 2.7% in real terms.",
+            anlam: "A large listed fashion retailer says the pressure on consumer spending became more pronounced in the third quarter. The company also cut its target for net new stores in Türkiye from 15 to 12."
+          }
+        },
+        {
+          baslik: "Ekim'de tekstil, giyim ve ayakkabı satış hacmi yıllık %4,1 arttı; toplam perakendede artış %5,6 oldu.",
+          anlam: "Giyimde satılan miktarın artışı genel perakendenin gerisinde kaldı ve Eylül için ilk açıklanan %7,8'in yaklaşık yarısına indi. Posta veya internet yoluyla satış yapan işletmelerin satış hacmi ise %19,6 arttı.",
+          ref: "veri",
+          en: {
+            baslik: "Sales volume of textiles, clothing and footwear rose 4.1% year on year in October; total retail grew 5.6%.",
+            anlam: "Growth in the quantity of clothing sold lagged overall retail and fell to about half of the 7.8% initially reported for September. Sales volume at businesses selling by mail order or internet rose 19.6%."
+          }
+        },
+        {
+          baslik: "2027 asgari ücreti için komisyon 9 Aralık'ta TÜRK-İŞ olmadan toplandı; ikinci toplantı 15 Aralık'ta.",
+          anlam: "İşçi tarafı geçen yıl olduğu gibi masada değil; Cumhuriyet'in haberine göre komisyonun çalışmalarını 31 Aralık'a kadar tamamlaması öngörülüyor. 2027 ücret bütçesinin ana girdisi Aralık'ın ikinci yarısında netleşecek.",
+          en: {
+            baslik: "The commission for the 2027 minimum wage met on 9 December without TÜRK-İŞ; the second meeting is on 15 December.",
+            anlam: "As last year, the workers' side is not at the table; according to a Cumhuriyet report, the commission is expected to complete its work by 31 December. The main input into the 2027 wage budget will become clear in the second half of December."
+          }
+        }
+      ],
+      ana: {
+        id: "ana",
+        kisa: "Mavi",
+        kategori: "tr",
+        tarih: "9 Aralık",
+        tur: "Şirket sonuçları",
+        okumaSuresi: 2,
+        baslik: "Mavi, talebin zayıfladığını belirterek 2026 hedeflerini düşürdü",
+        ozet: "Borsa İstanbul'da işlem gören Mavi, 9 Aralık'ta KAP'ta açıkladığı 1 Şubat–31 Ekim 2026 dönemi sonuçlarıyla birlikte yıl sonu beklentilerini aşağı yönlü güncelledi. Şirketin açıklamasına göre \"zayıflayan talep koşulları paralelinde\" FAVÖK marjı hedefi %18 ±0,5'ten %17 ±0,5'e indirildi; şirket yıl genelinde konsolide gelirin düşük tek haneli oranda daralmasını bekliyor. Enflasyon muhasebesine göre düzenlenen rakamlarda dokuz aylık gelir yıllık %2,7 azalarak 42 milyar 406 milyon TL oldu.",
+        ek: "Üçüncü çeyrekte (Ağustos–Ekim) gelir 15 milyar 773 milyon TL'den 14 milyar 924 milyon TL'ye geriledi. Şirkete göre dokuz aylık brüt kâr marjı 130 baz puan artarak %52,9'a yükseldi; Endeks24'ün aktardığı finansal tablolara göre ise satış, pazarlama ve dağıtım giderleri %8,8 arttı ve FAVÖK marjı %19,7'den %18,1'e indi. CEO Cüneyt Yavuz, üçüncü çeyrekte zorlaşan ekonomik koşulların ve alım gücü üzerindeki süregelen baskının Türkiye'de tüketicilerin harcama kararlarına daha belirgin biçimde yansıdığını söyledi. Şirket, Türkiye'deki net yeni mağaza açılışı hedefini 15'ten 12'ye indirdi; 15 mağazada metrekare genişlemesi, 30 mağazada yenileme ve Kuzey Amerika'da 6 yeni mağaza planı sürüyor.",
+        onemi: "Türkiye'de geniş kitleye hitap eden büyük bir moda perakendecisi, talepteki zayıflığın üçüncü çeyrekte belirginleştiğini açıkça söylüyor; bu, sektörün yıl sonu görünümüne dair somut bir veri noktası. Mavi örneğinde satışlar gerilerken brüt marj iyileşti, ancak giderlerin satıştan hızlı artması FAVÖK marjını aşağı çekti. Dokuz aylık FAVÖK marjı %18,1 iken yıllık hedefin %17 ±0,5'e çekilmesi, şirketin yılın son çeyreğinde marjın bu düzeyin altında kalmasını beklediği anlamına geliyor.",
+        bolumler: [
+          {
+            baslik: "Güncellenen 2026 beklentileri",
+            maddeler: [
+              "Konsolide gelir: düşük tek haneli daralma (önceki: yatay ile düşük tek haneli daralma arası).",
+              "FAVÖK marjı: %17 ±0,5 (önceki: %18 ±0,5); dokuz aylık gerçekleşme %18,1.",
+              "Türkiye'de net yeni mağaza: 12 (önceki: 15); 15 mağazada genişleme ve 30 mağazada yenileme hedefi korundu."
+            ]
+          },
+          {
+            baslik: "Dokuz ayın diğer rakamları",
+            maddeler: [
+              "Gelirin %69'u perakende, %22'si toptan, %9'u e-ticaretten geldi; net kâr 1 milyar 489 milyon TL (geçen yıl 2 milyar 682 milyon TL)."
+            ]
+          }
+        ],
+        not: "FAVÖK: Faiz, amortisman ve vergi öncesi kâr; şirketin esas faaliyetlerinden elde ettiği kârın göstergesi. FAVÖK marjı: FAVÖK'ün gelire oranı. Enflasyon muhasebesi: Geçen yılın rakamlarının bugünkü satın alma gücüne çevrilerek karşılaştırılması; bu nedenle değişimler reel (enflasyondan arındırılmış) değişimi gösterir. Baz puan: Yüzde puanın yüzde biri; 130 baz puan 1,3 puana eşittir. KAP: Kamuyu Aydınlatma Platformu; borsa şirketlerinin resmî açıklamalarını yaptığı sistem.",
+        kapak: {
+          gorsel: "kapak-sayi9.jpg",
+          gorselAciklama: "Solda üzerinde pembe bir elbise, nane yeşili bir tişört ve lavanta bir kazak asılı bir giysi askılığı; ortada önünde pembe bir daire bulunan yarı saydam mor bir alışveriş çantası; sağda soldan sağa kısalan lavanta, nane yeşili ve pembe üç sütun ile üzerlerinden aşağı doğru kıvrılan sarı bir ok",
+          en: { gorselAciklama: "On the left, a clothes rack with a pink dress, a mint-green T-shirt and a lavender sweater; in the centre, a translucent purple shopping bag with a pink circle on the front; on the right, three lavender, mint-green and pink columns getting shorter from left to right, with a yellow arrow curving downwards above them" }
+        },
+        kaynaklar: [
+          {
+            ad: "KAP · Mavi dokuz aylık sonuçlar yatırımcı raporu bildirimi",
+            url: "https://kap.org.tr/tr/api/BildirimPdf/1709505",
+            tip: "resmi",
+            en: { ad: "KAP · Mavi nine-month results investor report filing" }
+          },
+          {
+            ad: "Endeks24 · Mavi'nin 9 aylık net kârı 2,68 milyar liradan 1,49 milyar liraya indi",
+            url: "https://www.endeks24.com/mavi-nin-9-aylik-net-kari-2-68-milyar-liradan-1-49-milyar-liraya-indi",
+            tip: "ikinci",
+            en: { ad: "Endeks24 · Mavi's nine-month net profit fell from ₺2.68 billion to ₺1.49 billion" }
+          },
+          {
+            ad: "Fortune Türkiye · Mavi dokuz aylık finansal sonuçlarını açıkladı",
+            url: "https://www.fortuneturkey.com/mavi-dokuz-aylik-finansal-sonuclarini-acikladi",
+            tip: "ikinci",
+            en: { ad: "Fortune Türkiye · Mavi announces nine-month financial results" }
+          },
+          {
+            ad: "Ekonomist · Mavi 2026 yılı ilk dokuz aylık finansal sonuçlarını açıkladı",
+            url: "https://www.ekonomist.com.tr/borsa/mavi-2026-yili-ilk-dokuz-aylik-finansal-sonuclarini-acikladi-81797",
+            tip: "ikinci",
+            en: { ad: "Ekonomist · Mavi announces its first nine-month financial results for 2026" }
+          },
+          {
+            ad: "Habertürk · Mavi'den 1,5 milyar TL net kâr",
+            url: "https://www.haberturk.com/ekonomi/mavi-den-1-5-milyar-tl-net-kar-3933863",
+            tip: "ikinci",
+            en: { ad: "Habertürk · Mavi posts ₺1.5 billion net profit" }
+          }
+        ],
+        en: {
+          kisa: "Mavi",
+          tarih: "9 Dec",
+          tur: "Company results",
+          baslik: "Mavi cuts 2026 targets, saying demand has weakened",
+          ozet: "Mavi, listed on Borsa Istanbul, revised its year-end guidance downwards together with its results for 1 February–31 October 2026, published on KAP on 9 December. According to the company, the EBITDA margin target was cut from 18% ±0.5 to 17% ±0.5 \"in line with weakening demand conditions\"; the company expects consolidated revenue to contract at a low single-digit rate for the year. In figures prepared under inflation accounting, nine-month revenue fell 2.7% year on year to ₺42,406 million.",
+          ek: "In the third quarter (August–October), revenue fell from ₺15,773 million to ₺14,924 million. According to the company, the nine-month gross margin rose 130 basis points to 52.9%; according to the financial statements reported by Endeks24, selling, marketing and distribution expenses rose 8.8% and the EBITDA margin fell from 19.7% to 18.1%. CEO Cüneyt Yavuz said tougher economic conditions and the ongoing pressure on purchasing power in the third quarter were reflected more clearly in consumers' spending decisions in Türkiye. The company cut its target for net new store openings in Türkiye from 15 to 12; plans for floor-space expansion at 15 stores, refurbishment of 30 stores and 6 new stores in North America remain in place.",
+          onemi: "A large fashion retailer serving the mass market in Türkiye is saying openly that demand weakness became more pronounced in the third quarter; this is a concrete data point on the sector's year-end outlook. In Mavi's case, gross margin improved while sales fell, but expenses growing faster than sales pulled the EBITDA margin down. With the nine-month EBITDA margin at 18.1%, cutting the full-year target to 17% ±0.5 means the company expects the margin to fall below that level in the final quarter of the year.",
+          bolumler: [
+            {
+              baslik: "Updated 2026 guidance",
+              maddeler: [
+                "Consolidated revenue: low single-digit contraction (previously: between flat and a low single-digit contraction).",
+                "EBITDA margin: 17% ±0.5 (previously: 18% ±0.5); nine-month outturn 18.1%.",
+                "Net new stores in Türkiye: 12 (previously: 15); targets for expansion at 15 stores and refurbishment of 30 stores were kept."
+              ]
+            },
+            {
+              baslik: "Other nine-month figures",
+              maddeler: [
+                "69% of revenue came from retail, 22% from wholesale and 9% from e-commerce; net profit was ₺1,489 million (₺2,682 million last year)."
+              ]
+            }
+          ],
+          not: "EBITDA: earnings before interest, tax, depreciation and amortisation; an indicator of profit from a company's core operations. EBITDA margin: EBITDA as a share of revenue. Inflation accounting: comparing last year's figures after restating them in today's purchasing power; changes therefore show real (inflation-adjusted) change. Basis point: one hundredth of a percentage point; 130 basis points equal 1.3 points. KAP: the Public Disclosure Platform, the system through which listed companies make official announcements."
+        }
+      },
+      haberler: [
+        {
+          id: "h1",
+          kisa: "TGSD istihdam",
+          kategori: "isgucu",
+          tarih: "9–10 Aralık",
+          tur: "Sektör raporu",
+          baslik: "TGSD: Tekstil ve hazır giyimde istihdam 2022'den beri 382 bin azaldı",
+          ozet: "Türkiye Giyim Sanayicileri Derneği'nin (TGSD) 9–10 Aralık'ta basına yansıyan sektörel durum raporuna göre tekstil ve hazır giyimde kayıtlı çalışan sayısı Aralık 2022'deki yaklaşık 1 milyon 222 binden Eylül 2026'da 840 bin 690'a indi; kayıp yaklaşık 382 bin kişi. Aynı dönemde iki sektördeki kayıtlı işyeri sayısı 64 bin 50'den 53 bin 34'e geriledi (%17,2 azalış).",
+          ek: "Dünya'nın aktardığına göre dernek, 2027'de mevcut politikalar sürerse yaklaşık 36 bin, pazar daralması da sürerse 68 bin ek istihdam kaybı öngörüyor. TGSD Müşterek Başkanı Ümit Özüren'e göre 100 birimlik faaliyet kârının hazır giyimde 83'ü, tekstilde 130'u finansman giderlerine gidiyor. Dernek, kısa çalışma ödeneğinin 2027'de yeniden uygulanmasını ve çalışan başına istihdam desteği istedi.",
+          onemi: "Rakamlar mağaza çalışanlarını değil üretim tarafındaki kayıtlı istihdamı kapsıyor ve bir sektör derneğinin raporuna dayanıyor. Tedarik tarafındaki küçülme, yerli üreticilerle çalışan perakendeciler açısından kapasite ve tedarik sürekliliği sorusunu gündeme getiriyor. TGSD raporlarına ve dernek yöneticilerinin açıklamalarına göre ise bilançoları asıl zorlayan kalem finansman gideri.",
+          not: "TGSD: Türkiye Giyim Sanayicileri Derneği. Kayıtlı istihdam: Sosyal güvenlik sistemine kayıtlı çalışan sayısı. Kısa çalışma ödeneği: İşyerinde çalışma süresinin geçici olarak azaltıldığı dönemlerde çalışanlara İşsizlik Sigortası Fonu'ndan yapılan ödeme. Finansman gideri: Kredi faizi gibi borçlanma maliyetleri.",
+          kaynaklar: [
+            {
+              ad: "Dünya · TGSD'den yeni politika çağrısı",
+              url: "https://www.dunya.com/ekonomi/olcek-buyutelim-diyen-tgsdden-yeni-politika-cagrisi-devlet-akli-devreye-girsin-tesvikler-gozden-gecirilsin-haberi-850454",
+              tip: "ikinci",
+              en: { ad: "Dünya · New policy call from TGSD" }
+            },
+            {
+              ad: "Aydınlık · Hazır giyimde 11 bin iş yeri kapandı, istihdam 382 bin düştü",
+              url: "https://www.aydinlik.com.tr/haber/hazir-giyimde-tum-gostergeler-alarm-veriyor-11-bin-is-yeri-kapandi-istihdam-382-bin-dustu-602715",
+              tip: "ikinci",
+              en: { ad: "Aydınlık · 11,000 workplaces closed in clothing, employment down 382,000" }
+            }
+          ],
+          en: {
+            kisa: "TGSD employment",
+            tarih: "9–10 Dec",
+            tur: "Industry report",
+            baslik: "TGSD: textile and clothing jobs down 382,000 since 2022",
+            ozet: "According to the sectoral report of the Turkish Clothing Manufacturers' Association (TGSD), reported in the press on 9–10 December, the number of registered employees in textiles and clothing fell from about 1,222,000 in December 2022 to 840,690 in September 2026, a loss of about 382,000 people. Over the same period, the number of registered workplaces in the two sectors fell from 64,050 to 53,034 (a 17.2% decrease).",
+            ek: "According to Dünya, the association expects about 36,000 further job losses in 2027 if current policies continue and 68,000 if the market also keeps shrinking. According to TGSD Co-Chair Ümit Özüren, of every 100 units of operating profit, 83 go to financing costs in clothing and 130 in textiles. The association called for the short-time work allowance to be reintroduced in 2027 and for employment support per employee.",
+            onemi: "The figures cover registered employment in manufacturing, not store staff, and are based on an industry association's report. The contraction on the supply side raises questions of capacity and continuity of supply for retailers working with domestic manufacturers. According to TGSD reports and statements by the association's leaders, the item that strains balance sheets most is financing costs.",
+            not: "TGSD: the Turkish Clothing Manufacturers' Association. Registered employment: the number of employees registered in the social security system. Short-time work allowance: a payment from the Unemployment Insurance Fund to employees during periods when working hours at a workplace are temporarily reduced. Financing costs: borrowing costs such as loan interest."
+          }
+        },
+        {
+          id: "h2",
+          kisa: "Lululemon",
+          kategori: "moda",
+          tarih: "8 Aralık",
+          tur: "Şirket sonuçları",
+          baslik: "Lululemon ayakkabıdan çıkıyor, yıllık beklentisini düşürdü",
+          ozet: "Kanada merkezli spor giyim markası Lululemon'un 8 Aralık'ta açıkladığı ve 1 Kasım'da sona eren çeyreğe ait sonuçlara göre gelir yıllık %9 azalarak 2,3 milyar dolara geriledi; benzer satışlar %13, Amerika bölgesinde %19 düştü, uluslararası pazarlarda yatay kaldı. Şirket ayakkabı kategorisinden çıkacağını ve bu ürünlerin satışını 2027'nin ilk yarısında sonlandıracağını açıkladı; yıllık gelirin %7–8 gerilemesini bekliyor.",
+          ek: "Sonuçlar, Eylül'de göreve başlayan CEO Heidi O'Neill'in ilk sonuç açıklaması; Shop Eat Surf'ün aktardığına göre şirket 2027'yi bir \"sıfırlama yılı\" olarak görüyor ve Mart'ta önümüzdeki üç yıla ilişkin bir çerçeve paylaşacak. Nasdaq'ın aktardığına göre şirket yıllık beklentisini düşürdü; yönetim zayıflığı Amerika'da özellikle kadın taytlarındaki düşüşe ve Şükran Günü hafta sonunda ABD e-ticaretinde beklentinin altında kalan satışlara bağladı, ürün yeniliğindeki tutarsızlığı, fazla geniş ürün yelpazesini ve zayıflayan marka farklılaşmasını da sorunlar arasında saydı. Ayakkabıdan çıkış için dördüncü çeyrekte yaklaşık 30–35 milyon dolarlık stok karşılığı, varlık değer düşüklüğü ve kıdem tazminatı gideri bekleniyor. O'Neill, \"Daha güçlü ve daha rekabetçi bir lululemon inşa etmek için hızla hareket ediyoruz\" dedi.",
+          onemi: "Lululemon örneğinde satış düşüşü markanın çekirdek ürünü olan kadın taytlarında yoğunlaştı; yeni CEO'nun ilk adımlarından biri ürün yelpazesini daraltmak oldu. Güçlü bir uluslararası spor giyim markasının ABD'deki talep kaybı, kategori rekabetinin hızla değişebildiğini gösteren bir örnek.",
+          not: "Benzer satışlar: En az bir yıldır açık olan mağazalar ve online kanaldaki satışların yıllık değişimi. Değer düşüklüğü: Bir varlığın kayıtlı değerinin, beklenen getirisine göre aşağı çekilmesi.",
+          kaynaklar: [
+            {
+              ad: "Lululemon (SEC) · 2026 üçüncü çeyrek sonuçları",
+              url: "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+              tip: "resmi",
+              en: { ad: "Lululemon (SEC) · Third quarter 2026 results" }
+            },
+            {
+              ad: "Shop Eat Surf · Lululemon'un yeni CEO'su ilk sonuç toplantısında planını anlattı",
+              url: "https://shop-eat-surf-outdoor.com/news/new-lululemon-ceo-heidi-oneill-lays-out-turnaround-plan-in-first-earnings-call/625384/",
+              tip: "ikinci",
+              en: { ad: "Shop Eat Surf · New Lululemon CEO Heidi O'Neill lays out turnaround plan in first earnings call" }
+            },
+            {
+              ad: "Nasdaq · Lululemon yıllık beklentisini düşürdü",
+              url: "https://www.nasdaq.com/articles/lululemon-beats-q3-earnings-estimates-cuts-outlook-soft-demand",
+              tip: "ikinci",
+              en: { ad: "Nasdaq · Lululemon beats Q3 estimates, cuts outlook on soft demand" }
+            }
+          ],
+          en: {
+            kisa: "Lululemon",
+            tarih: "8 Dec",
+            tur: "Company results",
+            baslik: "Lululemon to exit footwear, cuts full-year outlook",
+            ozet: "According to Canada-based sportswear brand Lululemon's results for the quarter ended 1 November, published on 8 December, revenue fell 9% year on year to $2.3 billion; comparable sales fell 13%, and 19% in the Americas, while they were flat in international markets. The company said it will exit the footwear category and stop selling these products in the first half of 2027; it expects full-year revenue to fall 7–8%.",
+            ek: "These were the first results under CEO Heidi O'Neill, who took over in September; according to Shop Eat Surf, the company sees 2027 as a \"reset year\" and will share a framework for the next three years in March. According to Nasdaq, the company cut its full-year outlook; management attributed the weakness to a decline in the Americas, particularly in women's leggings, and to weaker-than-expected US e-commerce sales over the Thanksgiving weekend, and also cited inconsistent innovation, an overly broad assortment and weakening brand differentiation. Charges of about $30–35 million for inventory provisions, asset impairments and severance are expected in the fourth quarter for the footwear exit. O'Neill said: \"We are moving with urgency to build a stronger, more competitive lululemon.\"",
+            onemi: "In Lululemon's case, the sales decline was concentrated in women's leggings, the brand's core product; one of the new CEO's first steps was to narrow the assortment. The loss of demand in the US for a strong international sportswear brand is an example of how quickly competition in a category can change.",
+            not: "Comparable sales: the annual change in sales at stores open for at least a year and online. Impairment: writing down the recorded value of an asset in line with its expected return."
+          }
+        },
+        {
+          id: "h3",
+          kisa: "Faiz kararı",
+          kategori: "tr",
+          tarih: "10 Aralık",
+          tur: "Para politikası",
+          baslik: "Merkez Bankası politika faizini %36'da sabit tuttu",
+          ozet: "Türkiye Cumhuriyet Merkez Bankası (TCMB) Para Politikası Kurulu, yılın son toplantısında 10 Aralık'ta politika faizini %36'da sabit tuttu; gecelik borç verme faizi %39'da, gecelik borçlanma faizi %34,5'te bırakıldı. Kurul, Ekim toplantısında faizi %37'den %36'ya indirmişti.",
+          ek: "Kurulun açıklamasında \"Aylık dalgalanmalara karşın, son dönem enflasyon gerçekleşmeleri ana eğilimdeki gerilemeyi teyit etmektedir\" denildi; süregelen jeopolitik gerilimlerin enflasyon görünümündeki yukarı yönlü riskleri canlı tuttuğu belirtildi. Kurul, adımların zamanlaması ve büyüklüğünün enflasyon görünümü odaklı, toplantı bazlı ve ihtiyatlı bir yaklaşımla belirleneceğini yineledi. 2027'nin ilk faiz kararı 21 Ocak'ta açıklanacak.",
+          onemi: "Politika faizindeki duraklama, Kasım'da yeniden %30'u aşan yıllık enflasyonla (Sayı 8) birlikte okunuyor. Finansman maliyeti, stok ve yatırımlarını krediyle finanse eden perakendeciler ile taksitli alışveriş yapan tüketiciler açısından izlenen başlıklardan biri; aynı hafta TGSD raporunda da finansman giderinin üreticilerin faaliyet kârındaki payı öne çıktı.",
+          not: "Politika faizi: Merkez Bankası'nın bir hafta vadeli fonlama faizi; kredi ve mevduat faizlerinin temel referansı. Para Politikası Kurulu (PPK): Faiz kararlarını veren kurul.",
+          kaynaklar: [
+            {
+              ad: "Anadolu Ajansı · Merkez Bankası politika faizini değiştirmedi",
+              url: "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-politika-faizini-degistirmedi/4154348",
+              tip: "ikinci",
+              en: { ad: "Anadolu Agency · Central Bank leaves policy rate unchanged" }
+            },
+            {
+              ad: "Forbes Türkiye · Merkez Bankası yılın son toplantısında faizi %36'da sabit tuttu",
+              url: "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu",
+              tip: "ikinci",
+              en: { ad: "Forbes Türkiye · Central Bank holds rate at 36% at last meeting of the year" }
+            },
+            {
+              ad: "Ekonomim · Merkez Bankası 2027 toplantı takvimini duyurdu",
+              url: "https://www.ekonomim.com/ekonomi/merkez-bankasi-2027-toplanti-takvimini-duyurdu-piyasalarin-gozu-bu-tarihlerde-haberi-936722",
+              tip: "ikinci",
+              en: { ad: "Ekonomim · Central Bank announces 2027 meeting calendar" }
+            }
+          ],
+          en: {
+            kisa: "Rate decision",
+            tarih: "10 Dec",
+            tur: "Monetary policy",
+            baslik: "Central Bank holds policy rate at 36%",
+            ozet: "The Monetary Policy Committee of the Central Bank of the Republic of Türkiye (CBRT) held the policy rate at 36% at its last meeting of the year on 10 December; the overnight lending rate was kept at 39% and the overnight borrowing rate at 34.5%. The Committee had cut the rate from 37% to 36% at its October meeting.",
+            ek: "The Committee's statement said: \"Despite monthly fluctuations, recent inflation outturns confirm the decline in the underlying trend\"; it noted that ongoing geopolitical tensions keep upside risks to the inflation outlook alive. The Committee repeated that the timing and size of steps will be set with an approach focused on the inflation outlook, decided meeting by meeting and with caution. The first rate decision of 2027 will be announced on 21 January.",
+            onemi: "The pause in the policy rate is read together with annual inflation, which rose above 30% again in November (Issue 8). Financing costs are one of the issues watched by retailers that fund their inventory and investment with loans and by consumers who buy in instalments; in the same week, the TGSD report also highlighted the share of financing costs in manufacturers' operating profit.",
+            not: "Policy rate: the Central Bank's one-week funding rate; the main reference for loan and deposit rates. Monetary Policy Committee (MPC): the committee that sets interest rates."
+          }
+        }
+      ],
+      takipte: [
+        {
+          baslik: "Asgari ücret komisyonu TÜRK-İŞ olmadan toplandı; ikinci toplantı 15 Aralık'ta",
+          kategori: "isgucu",
+          tarih: "9 Aralık",
+          onceki: { no: 8, id: "ana" },
+          simdi: "Asgari Ücret Tespit Komisyonu ilk toplantısını 9 Aralık'ta hükümet ve işveren (TİSK) temsilcileriyle yaptı; işçi tarafını temsil eden TÜRK-İŞ katılmadı. Bakanlık ikinci toplantının 15 Aralık'ta yapılacağını duyurdu; Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, 2026'da aylık 1.270 TL olarak uygulanan asgari ücret desteğini hatırlattı.",
+          kaynaklar: [
+            {
+              ad: "Anadolu Ajansı · Asgari Ücret Tespit Komisyonu ikinci toplantısını 15 Aralık'ta yapacak",
+              url: "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-15-aralikta-yapacak/4152874",
+              tip: "ikinci",
+              en: { ad: "Anadolu Agency · Minimum Wage Determination Commission to hold second meeting on 15 December" }
+            },
+            {
+              ad: "Karar · Asgari ücret pazarlığında ikinci tur: Komisyon 15 Aralık'ta toplanacak",
+              url: "https://www.karar.com/ekonomi-haberleri/asgari-ucret-pazarliginda-ikinci-tur-komisyon-15-aralikta-toplanacak-2089798",
+              tip: "ikinci",
+              en: { ad: "Karar · Second round of minimum wage talks: commission to meet on 15 December" }
+            }
+          ],
+          en: {
+            baslik: "Minimum wage commission met without TÜRK-İŞ; second meeting on 15 December",
+            tarih: "9 Dec",
+            simdi: "The Minimum Wage Determination Commission held its first meeting on 9 December with government and employer (TİSK) representatives; TÜRK-İŞ, which represents workers, did not attend. The Ministry announced that the second meeting will be held on 15 December; Minister of Labour and Social Security Vedat Işıkhan noted the minimum wage support applied at ₺1,270 a month in 2026."
+          }
+        }
+      ],
+      sinyal: {
+        baslik: "Talepteki yavaşlama farklı kaynaklarda aynı yönde",
+        metin: "Bu hafta talebe dair üç ayrı kaynak aynı yönü gösteriyor. Türkiye'de bir moda perakendecisi, tüketici harcamalarındaki baskının üçüncü çeyrekte belirginleştiğini kendi sonuçlarıyla açıkladı. TÜİK verisi de giyimde satılan miktarın artışının Ekim'de genel perakendenin gerisinde kaldığını gösterdi. Bir spor giyim markası da çekirdek ürünü olan kadın taytlarında ABD'de talep kaybı yaşadığını söyledi. İki şirket de bu hafta yıllık hedeflerini aşağı çekti.",
+        dayanak: ["ana", "veri", "h2"],
+        en: {
+          baslik: "Slowing demand points the same way across sources",
+          metin: "This week, three separate sources on demand point the same way. In Türkiye, a fashion retailer reported through its own results that pressure on consumer spending became more pronounced in the third quarter. TurkStat data also showed that growth in the quantity of clothing sold lagged overall retail in October. A sportswear brand also said it had lost demand in the US for women's leggings, its core product. Both companies cut their full-year targets this week."
+        }
+      },
+      veri: {
+        id: "veri",
+        kisa: "Ekim perakende",
+        kategori: "tr",
+        tarih: "11 Aralık",
+        tur: "Resmî veri",
+        deger: "%4,1",
+        baslik: "Giyimde satış hacmi artışı Ekim'de %4,1'e yavaşladı",
+        metin: "TÜİK'in 11 Aralık'ta açıkladığı verilere göre perakende satış hacmi Ekim'de yıllık %5,6 arttı, Eylül'e göre %0,4 azaldı. Tekstil, giyim ve ayakkabı satış hacmindeki yıllık artış %4,1 ile Eylül için ilk açıklanan %7,8'in (Sayı 5) yaklaşık yarısına indi. Posta veya internet yoluyla satış yapan işletmelerin satış hacmi ise yıllık %19,6 arttı.",
+        karsilastirma: [
+          { etiket: "Posta veya internet yoluyla", deger: 19.6, en: { etiket: "Mail order or internet" } },
+          { etiket: "Bilgisayar, kitap, iletişim", deger: 7.5, en: { etiket: "Computers, books, communication" } },
+          { etiket: "Gıda dışı (yakıt hariç)", deger: 6.8, en: { etiket: "Non-food (excl. fuel)" } },
+          { etiket: "Toplam perakende", deger: 5.6, en: { etiket: "Total retail" } },
+          { etiket: "Gıda, içecek ve tütün", deger: 5.0, en: { etiket: "Food, beverages and tobacco" } },
+          { etiket: "Tekstil, giyim ve ayakkabı", deger: 4.1, vurgu: true, en: { etiket: "Textiles, clothing and footwear" } }
+        ],
+        olcek: 20,
+        orneklem: "Satış hacmi, yıllık değişim (%), Ekim 2026 · TÜİK, 11 Aralık 2026'da açıklandı",
+        ozet: "Ekim verilerinden öne çıkanlar:",
+        maddeler: [
+          "Toplam perakende satış hacmindeki yıllık artış Eylül için ilk açıklanan %7,7'den %5,6'ya indi; Finans Hattı'na göre bu, Temmuz 2022'den bu yana en düşük yıllık artış.",
+          "Tekstil, giyim ve ayakkabı satış hacmi Eylül'e göre %0,1 azaldı.",
+          "Toplam ticaret satış hacmi yıllık %4,3 azaldı; düşüş toptan ticarette %7,6, motorlu taşıt ticaretinde %12,7 oldu.",
+          "Kasım verisi 11 Ocak 2027'de açıklanacak."
+        ],
+        onemi: "Giyimde satılan miktarın artışı Ekim'de genel perakendenin gerisinde kaldı; aynı hafta Mavi de üçüncü çeyrekte tüketici harcamalarının daha belirgin biçimde baskı altında kaldığını açıkladı. Posta veya internet yoluyla satış yapan işletmelerin satış hacmindeki artışın toplam perakendenin üç katından fazla olması, satışın kanallar arasında nasıl dağıldığı sorusunu öne çıkarıyor.",
+        not: "Satış hacmi: Fiyat değişimlerinin etkisi çıkarılarak hesaplanan, satılan miktardaki değişim. Posta veya internet yoluyla satış: Ürün grubuna göre değil satış kanalına göre ayrılan bir alt grup; esas olarak bu kanallarla satış yapan işletmeleri kapsar ve yalnızca giyimi göstermez. Yıllık değişim: Geçen yılın aynı ayına göre değişim. Aylık değişim: Bir önceki aya göre, mevsim ve takvim etkilerinden arındırılmış değişim.",
+        kaynaklar: [
+          {
+            ad: "YatırımX · TÜİK Ekim 2026 ticaret satış hacmi ve perakende alt kalemleri",
+            url: "https://www.yatirimx.com.tr/ekonomi/ticarette-dusus-suruyor-perakende-satislarda-dikkat-ceken-artis/29605",
+            tip: "ikinci",
+            en: { ad: "YatırımX · TurkStat October 2026 trade sales volume and retail sub-groups" }
+          },
+          {
+            ad: "Endeks24 · Ekimde toplam ciro %29 arttı, ticaret satış hacmi %4,3 azaldı",
+            url: "https://www.endeks24.com/ekimde-toplam-ciro-yuzde-29-artti-ticaret-satis-hacmi-yuzde-4-3-azaldi",
+            tip: "ikinci",
+            en: { ad: "Endeks24 · Total turnover up 29% in October, trade sales volume down 4.3%" }
+          },
+          {
+            ad: "Finans Hattı · Perakende satışlar yıllık %5,6 arttı",
+            url: "https://finanshatti.com/perakende-satislar-yillik-56-artti-temmuz-2022den-beri-en-dusuk-seviye/",
+            tip: "ikinci",
+            en: { ad: "Finans Hattı · Retail sales up 5.6% year on year" }
+          }
+        ],
+        en: {
+          kisa: "October retail",
+          tarih: "11 Dec",
+          tur: "Official data",
+          deger: "4.1%",
+          baslik: "Clothing sales volume growth slowed to 4.1% in October",
+          metin: "According to data published by TurkStat on 11 December, retail sales volume rose 5.6% year on year in October and fell 0.4% from September. Annual growth in the sales volume of textiles, clothing and footwear was 4.1%, about half of the 7.8% initially reported for September (Issue 5). Sales volume at businesses selling by mail order or internet rose 19.6% year on year.",
+          orneklem: "Sales volume, annual change (%), October 2026 · TurkStat, published 11 December 2026",
+          ozet: "Highlights from the October data:",
+          maddeler: [
+            "Annual growth in total retail sales volume slowed from the 7.7% initially reported for September to 5.6%; according to Finans Hattı, this is the lowest annual increase since July 2022.",
+            "Sales volume of textiles, clothing and footwear fell 0.1% from September.",
+            "Total trade sales volume fell 4.3% year on year; the decline was 7.6% in wholesale trade and 12.7% in motor vehicle trade.",
+            "November data will be published on 11 January 2027."
+          ],
+          onemi: "Growth in the quantity of clothing sold lagged overall retail in October; in the same week, Mavi also said consumer spending had come under more pronounced pressure in the third quarter. Growth in sales volume at businesses selling by mail order or internet of more than three times the total retail rate raises the question of how sales are being distributed across channels.",
+          not: "Sales volume: the change in the quantity sold, calculated after removing the effect of price changes. Mail order or internet sales: a sub-group defined by sales channel rather than product group; it mainly covers businesses selling through these channels and does not show clothing alone. Annual change: change compared with the same month of the previous year. Monthly change: change from the previous month, adjusted for seasonal and calendar effects."
+        }
+      },
+      etkinlikler: [
+        {
+          ad: "Asgari Ücret Tespit Komisyonu ikinci toplantısı",
+          tur: "Toplantı",
+          baslangic: "2026-12-15",
+          bitis: "2026-12-15",
+          yer: "Ankara",
+          aciklama: "2027 asgari ücretini belirleyecek komisyon, Çalışma ve Sosyal Güvenlik Bakanlığı'nda ikinci kez toplanacak.",
+          url: "https://www.aa.com.tr/tr/gundem/asgari-ucret-tespit-komisyonu-ikinci-toplantisini-15-aralikta-yapacak/4152874",
+          en: {
+            ad: "Second meeting of the Minimum Wage Determination Commission",
+            tur: "Meeting",
+            yer: "Ankara",
+            aciklama: "The commission that will set the 2027 minimum wage will meet for the second time at the Ministry of Labour and Social Security."
+          }
+        },
+        {
+          ad: "2027 asgari ücret kararı",
+          tur: "Karar günü",
+          baslangic: "2026-12-31",
+          bitis: "2026-12-31",
+          yer: "Ankara",
+          aciklama: "Cumhuriyet'in haberine göre komisyonun dört toplantı yapması ve çalışmalarını 31 Aralık'a kadar tamamlaması öngörülüyor; kesin karar tarihi açıklanmadı.",
+          url: "https://www.cumhuriyet.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-nda-kimler-var-asgari-ucret-tespit-komisyonu-ne-zaman-saat-kacta-toplanacak-2563321",
+          en: {
+            ad: "2027 minimum wage decision",
+            tur: "Decision day",
+            yer: "Ankara",
+            aciklama: "According to a Cumhuriyet report, the commission is expected to hold four meetings and complete its work by 31 December; no exact decision date has been announced.",
+            tahminiMetin: "By 31 December (estimated)"
+          },
+          tahmini: true,
+          tahminiMetin: "31 Aralık'a kadar (tahmini)"
+        },
+        {
+          ad: "Aralık ayı enflasyonu",
+          tur: "Veri günü",
+          baslangic: "2027-01-04",
+          bitis: "2027-01-04",
+          yer: "TÜİK",
+          aciklama: "TÜİK, 2026'nın son enflasyon verisini açıklayacak. Tarih Endeks24'ün haberinden; TÜİK'in 2027 takviminden doğrulanamadı.",
+          url: "https://www.endeks24.com/yillik-enflasyon-kasimda-yuzde-30-08-e-cikip-yeniden-yuzde-30-u-asti",
+          en: {
+            ad: "December inflation",
+            tur: "Data release",
+            yer: "TurkStat",
+            aciklama: "TurkStat will publish the last inflation data of 2026. The date is taken from an Endeks24 report; it could not be verified against TurkStat's 2027 calendar.",
+            tahminiMetin: "4 January (estimated)"
+          },
+          tahmini: true,
+          tahminiMetin: "4 Ocak (tahmini)"
+        },
+        {
+          ad: "Kasım ayı perakende satışları",
+          tur: "Veri günü",
+          baslangic: "2027-01-11",
+          bitis: "2027-01-11",
+          yer: "TÜİK",
+          aciklama: "TÜİK Kasım ayı ticaret satış hacmi verilerini açıklayacak; Efsane Cuma ve indirim dönemini kapsayan ayda giyim satışlarının yönü görülecek. Tarih Endeks24'ün haberinden.",
+          url: "https://www.endeks24.com/ekimde-toplam-ciro-yuzde-29-artti-ticaret-satis-hacmi-yuzde-4-3-azaldi",
+          en: {
+            ad: "November retail sales",
+            tur: "Data release",
+            yer: "TurkStat",
+            aciklama: "TurkStat will publish November trade sales volume data, showing the direction of clothing sales in the month that includes Black Friday and the discount period. The date is taken from an Endeks24 report."
+          }
+        },
+        {
+          ad: "Salon International de la Lingerie ve Interfilière Paris",
+          tur: "Fuar",
+          baslangic: "2027-01-16",
+          bitis: "2027-01-18",
+          yer: "Paris",
+          aciklama: "İç giyim, ev giyimi ve mayo markaları ile bu kategorilere kumaş ve malzeme sağlayan üreticilerin bir araya geldiği uluslararası fuar; Porte de Versailles fuar alanında.",
+          url: "https://saloninternationaldelalingerie.com/salon-international-de-la-lingerie-en/",
+          en: {
+            ad: "Salon International de la Lingerie and Interfilière Paris",
+            tur: "Trade fair",
+            yer: "Paris",
+            aciklama: "International trade fair bringing together intimates, loungewear and swimwear brands and makers of fabrics and materials for these categories; at the Porte de Versailles exhibition centre."
+          }
+        },
+        {
+          ad: "Merkez Bankası faiz kararı",
+          tur: "Karar günü",
+          baslangic: "2027-01-21",
+          bitis: "2027-01-21",
+          yer: "TCMB",
+          aciklama: "Para Politikası Kurulu'nun 2027'deki ilk toplantısı. Aralık'taki toplantıda politika faizi %36'da sabit tutulmuştu.",
+          url: "https://www.ekonomim.com/ekonomi/merkez-bankasi-2027-toplanti-takvimini-duyurdu-piyasalarin-gozu-bu-tarihlerde-haberi-936722",
+          en: {
+            ad: "Central Bank rate decision",
+            tur: "Decision day",
+            yer: "CBRT",
+            aciklama: "The Monetary Policy Committee's first meeting of 2027. At the December meeting the policy rate was held at 36%."
+          }
+        }
+      ],
+      en: {
+        donem: "7–13 December 2026",
+        yayin: "13 December 2026",
+        sonraki: "Sunday, 20 December",
+        gundemNotu: "2 Türkiye, 1 global"
+      }
+    },
     {
       no: 8,
       donem: "30 Kasım – 6 Aralık 2026",
